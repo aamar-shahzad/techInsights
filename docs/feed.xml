@@ -5,97 +5,187 @@
   <link>https://aamar-shahzad.github.io/techInsights/</link>
   <description>Daily curated news on AI, developer tools, and the tech industry</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 28 Nov 2026 16:53:10 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 01:15:17 +0000</lastBuildDate>
   <atom:link href="https://aamar-shahzad.github.io/techInsights/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>SSH authorized_keys: find out who can still log in</title>
-    <link>https://dev.to/als-ops/ssh-authorizedkeys-find-out-who-can-still-log-in-cbm</link>
-    <guid>https://dev.to/als-ops/ssh-authorizedkeys-find-out-who-can-still-log-in-cbm</guid>
-    <pubDate>Sat, 28 Nov 2026 16:50:04 +0000</pubDate>
+    <title>A brand-new Microsoft 365 tenant failed 35 CISA checks. Here are the 6 fixes I made in 30 minutes.</title>
+    <link>https://dev.to/cdsecuritylab/a-brand-new-microsoft-365-tenant-failed-35-cisa-checks-here-are-the-6-fixes-i-made-in-30-minutes-3lam</link>
+    <guid>https://dev.to/cdsecuritylab/a-brand-new-microsoft-365-tenant-failed-35-cisa-checks-here-are-the-6-fixes-i-made-in-30-minutes-3lam</guid>
+    <pubDate>Sun, 29 Nov 2026 01:10:22 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>A password gets changed when someone leaves. A key in authorized_keys usually doesn’t. It keeps working until someone deletes the line, and most servers collect them: the key the hosting panel...</description>
+    <description>Lab build. Every number and screenshot below comes from a Microsoft 365 Business Premium lab tenant I set up and scanned myself. No customer data. TL;DR A brand-new tenant, nothing changed, failed...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>The Contact Page: What I Ask For, and What I Never Ask For</title>
-    <link>https://dev.to/mobeenahmedgondal/the-contact-page-what-i-ask-for-and-what-i-never-ask-for-57p4</link>
-    <guid>https://dev.to/mobeenahmedgondal/the-contact-page-what-i-ask-for-and-what-i-never-ask-for-57p4</guid>
-    <pubDate>Sat, 28 Nov 2026 16:49:49 +0000</pubDate>
+    <title>Sand.ai MAGI-2 in Production (Late 2026): Specs, Single-Model Wrapper Risks, and Real Credit Math vs Veo 3 &amp; Seedance 2.5</title>
+    <link>https://dev.to/charlielz/sandai-magi-2-in-production-late-2026-specs-single-model-wrapper-risks-and-real-credit-math-nho</link>
+    <guid>https://dev.to/charlielz/sandai-magi-2-in-production-late-2026-specs-single-model-wrapper-risks-and-real-credit-math-nho</guid>
+    <pubDate>Sun, 29 Nov 2026 01:10:18 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Every tool site needs a contact page, and mine nearly did not have a real one. For weeks the page existed, it looked finished, and it sent nothing anywhere. The button worked, the fields worked,...</description>
+    <description>Editorial Disclosure: I build and maintain Vidle, a multi-model AI video workspace that hosts MAGI-2 alongside Veo 3 and Seedance 2.5. The specs, billing pitfalls, and model tradeoffs below are...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Stop counting N+1 queries by eye — one rule finds them all</title>
-    <link>https://dev.to/songrenshuo/stop-counting-n1-queries-by-eye-one-rule-finds-them-all-2n23</link>
-    <guid>https://dev.to/songrenshuo/stop-counting-n1-queries-by-eye-one-rule-finds-them-all-2n23</guid>
-    <pubDate>Sat, 28 Nov 2026 16:49:43 +0000</pubDate>
+    <title>AI PM Portfolio Review: How to Turn Feedback Into Your Next Three Fixes</title>
+    <link>https://dev.to/jay_offerku/ai-pm-portfolio-review-how-to-turn-feedback-into-your-next-three-fixes-c61</link>
+    <guid>https://dev.to/jay_offerku/ai-pm-portfolio-review-how-to-turn-feedback-into-your-next-three-fixes-c61</guid>
+    <pubDate>Sun, 29 Nov 2026 01:09:27 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>A list endpoint loads 50 orders. One query fetches the page. Then, to render each order&apos;s owner, the code fires one more lookup per row — fifty statements that read SELECT id, username, avatar...</description>
+    <description>Most advice about AI PM portfolios is about what to put in. This post is about the other half: what happens when someone reviews it, and how to turn that review into the right next revision...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Split one fuzzy user request into 3 coherent issues — the past/now/future triage pattern</title>
-    <link>https://dev.to/kanta13jp1/split-one-fuzzy-user-request-into-3-coherent-issues-the-pastnowfuture-triage-pattern-47kd</link>
-    <guid>https://dev.to/kanta13jp1/split-one-fuzzy-user-request-into-3-coherent-issues-the-pastnowfuture-triage-pattern-47kd</guid>
-    <pubDate>Sat, 28 Nov 2026 16:49:42 +0000</pubDate>
+    <title>Overcaution hay tự phá hoại? Bài học kiến trúc agent từ tranh cãi quanh Claude</title>
+    <link>https://dev.to/tintucai/overcaution-hay-tu-pha-hoai-bai-hoc-kien-truc-agent-tu-tranh-cai-quanh-claude-196e</link>
+    <guid>https://dev.to/tintucai/overcaution-hay-tu-pha-hoai-bai-hoc-kien-truc-agent-tu-tranh-cai-quanh-claude-196e</guid>
+    <pubDate>Sun, 29 Nov 2026 01:08:44 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>TL;DR When a user shows up with a fuzzy ask like &quot;please ingest my payslips and tell me how much I can spend this month,&quot; shoving it into one giant issue tends to dead-lock triage and never ship....</description>
+    <description>Trong các pipeline phát triển phần mềm có tích hợp LLM, ranh giới giữa một cơ chế an toàn hoạt động quá mức và một lỗi logic âm thầm làm hỏng đầu ra thường rất mong manh. Cuối tháng 11/2026, cộng...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>How do you train a Flux or SDXL LoRA on a cloud GPU?</title>
-    <link>https://dev.to/viswaretas_kotra/how-do-you-train-a-flux-or-sdxl-lora-on-a-cloud-gpu-2deh</link>
-    <guid>https://dev.to/viswaretas_kotra/how-do-you-train-a-flux-or-sdxl-lora-on-a-cloud-gpu-2deh</guid>
-    <pubDate>Sat, 28 Nov 2026 16:49:07 +0000</pubDate>
+    <title>From COBOL Mainframes to Building My Own Computing Universe</title>
+    <link>https://dev.to/jameshoneybadger/from-cobol-mainframes-to-building-my-own-computing-universe-5ecb</link>
+    <guid>https://dev.to/jameshoneybadger/from-cobol-mainframes-to-building-my-own-computing-universe-5ecb</guid>
+    <pubDate>Sun, 29 Nov 2026 01:07:37 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>A Flux or SDXL LoRA trains as one GPU job running Hugging Face diffusers&apos; DreamBooth LoRA script: SDXL fits a 24 GB card, and Flux dev needs about 26 GB in BF16 or 9 GB with QLoRA. On Nodus, an...</description>
+    <description>I started programming in an era when understanding a computer meant understanding considerably more than its user interface. My professional background includes COBOL mainframe development,...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Dev News Digest: 28 Nov 2026, 18:00</title>
-    <link>https://dev.to/magnus_ferm/dev-news-digest-28-nov-2026-1800-1b3k</link>
-    <guid>https://dev.to/magnus_ferm/dev-news-digest-28-nov-2026-1800-1b3k</guid>
-    <pubDate>Sat, 28 Nov 2026 16:48:42 +0000</pubDate>
+    <title>I Planted 20 Bugs for Three AI Reviewers. Being Right Wasn&apos;t Enough.</title>
+    <link>https://dev.to/kenielzep97/i-planted-20-bugs-for-three-ai-reviewers-being-right-wasnt-enough-6lk</link>
+    <guid>https://dev.to/kenielzep97/i-planted-20-bugs-for-three-ai-reviewers-being-right-wasnt-enough-6lk</guid>
+    <pubDate>Sun, 29 Nov 2026 01:06:10 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>A quick roundup of AI and developer news since the last digest. AI models &amp; research DeepMind&apos;s &quot;Humanity&apos;s First Exam&quot; tests reliability instead of peak scores: The new benchmark runs 18 models...</description>
+    <description>Reviewer Planted bugs caught (of 20) False alarms (of 20 clean functions) ChatGPT 20 0 Grok (possible contamination: same account as the key reviewer) 20 0 DeepSeek V4 Pro 17 0 llama3 8B (local)...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Your MCP tool is an API for an unreliable caller</title>
-    <link>https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54</link>
-    <guid>https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54</guid>
-    <pubDate>Sat, 28 Nov 2026 16:47:07 +0000</pubDate>
+    <title>CSRF in AI-built apps: can another website make your logged-in users do things? (a 5-minute test)</title>
+    <link>https://dev.to/proofforge_live/csrf-in-ai-built-apps-can-another-website-make-your-logged-in-users-do-things-a-5-minute-test-56dp</link>
+    <guid>https://dev.to/proofforge_live/csrf-in-ai-built-apps-can-another-website-make-your-logged-in-users-do-things-a-5-minute-test-56dp</guid>
+    <pubDate>Sun, 29 Nov 2026 01:05:30 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Summary MCP made it cheap to expose a function to an agent. It also made it cheap to expose the wrong one. One ledger_admin(action, payload) tool hides twelve actions behind a free-form object;...</description>
+    <description>CSRF stands for cross-site request forgery. A visitor is logged in to your app. They open another website, and that site quietly makes their browser send a request to your app, such as &quot;change...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Testing LibreOffice Calc formulas from the command line: why my first test passed without recalculating</title>
-    <link>https://dev.to/superlede/testing-libreoffice-calc-formulas-from-the-command-line-why-my-first-test-passed-without-4dfi</link>
-    <guid>https://dev.to/superlede/testing-libreoffice-calc-formulas-from-the-command-line-why-my-first-test-passed-without-4dfi</guid>
-    <pubDate>Sat, 28 Nov 2026 16:47:06 +0000</pubDate>
+    <title>Điểm tin Tech, AI &amp; CVE cuối 11/2026: Lỗ hổng Linux NFS2ROOT, Fail2Install và Local AI 128GB</title>
+    <link>https://dev.to/dieupxse/diem-tin-tech-ai-cve-cuoi-112026-lo-hong-linux-nfs2root-fail2install-va-local-ai-128gb-4n4e</link>
+    <guid>https://dev.to/dieupxse/diem-tin-tech-ai-cve-cuoi-112026-lo-hong-linux-nfs2root-fail2install-va-local-ai-128gb-4n4e</guid>
+    <pubDate>Sun, 29 Nov 2026 01:04:54 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>We maintain two small Calc templates: a YouTube Partner Program eligibility tracker template and a Facebook Page monetization tracker for Calc. You enter your current numbers and what you gained...</description>
+    <description>Sáng Chủ nhật cuối tháng 11/2026, nếu bạn định pha một ly cà phê rồi thảnh thơi lướt GitHub hay dọn dẹp homelab, xin chia buồn: giới hạ tầng và an ninh mạng tuần qua vừa có một đợt &quot;tập thể dục...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>How We Measured NFP Volatility in Forex with Python and 1-Minute Data</title>
-    <link>https://dev.to/be4tradingforex/how-we-measured-nfp-volatility-in-forex-with-python-and-1-minute-data-36k2</link>
-    <guid>https://dev.to/be4tradingforex/how-we-measured-nfp-volatility-in-forex-with-python-and-1-minute-data-36k2</guid>
-    <pubDate>Sat, 28 Nov 2026 16:46:43 +0000</pubDate>
+    <title>Como Criar e Monetizar Hits de IA nas Principais Playlists em 2026</title>
+    <link>https://dev.to/leojulieta/como-criar-e-monetizar-hits-de-ia-nas-principais-playlists-em-2026-2c3f</link>
+    <guid>https://dev.to/leojulieta/como-criar-e-monetizar-hits-de-ia-nas-principais-playlists-em-2026-2c3f</guid>
+    <pubDate>Sun, 29 Nov 2026 01:04:53 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>How much does the forex market actually move when the US jobs report comes out? Traders repeat &quot;NFP is volatile&quot; all the time, but we wanted a number. So we measured it: 55 Non-Farm Payrolls...</description>
+    <description>🎧 Playlists de IA nos Principais Streams: Como Criar, Legalizar e Monetizar Seu Hit em 2026 Introdução A música gerada por inteligência artificial deixou de ser curiosidade de laboratório e já...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Stopping AI Citation Hallucinations and Cliché Prose in Research Drafts with a 5-State Verification Taxonomy</title>
-    <link>https://dev.to/alcyo_a702f7e3a9d20a/stopping-ai-citation-hallucinations-and-cliche-prose-in-research-drafts-with-a-5-state-verification-5i2</link>
-    <guid>https://dev.to/alcyo_a702f7e3a9d20a/stopping-ai-citation-hallucinations-and-cliche-prose-in-research-drafts-with-a-5-state-verification-5i2</guid>
-    <pubDate>Sat, 28 Nov 2026 16:46:35 +0000</pubDate>
+    <title>Sol Next v0.1.0-beta: Rust + Kotlin आधारित तेज़ और कम-टोकन वाला ओपन-सोर्स Android AI एजेंट (26.2s लाइव डेमो)</title>
+    <link>https://dev.to/chongyang/sol-next-v010-beta-rust-kotlin-aadhaarit-tej-aur-km-ttokn-vaalaa-opn-sors-android-ai-ejentt-262s-1070</link>
+    <guid>https://dev.to/chongyang/sol-next-v010-beta-rust-kotlin-aadhaarit-tej-aur-km-ttokn-vaalaa-opn-sors-android-ai-ejentt-262s-1070</guid>
+    <pubDate>Sun, 29 Nov 2026 01:04:41 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Using AI coding assistants (Claude Code, Cursor, Codex) to edit academic manuscripts speeds up restructuring—until two subtle failure modes hit peer review: Fabricated or mismatched bibliography...</description>
+    <description>ओपन-सोर्स रिपॉज़िटरी (Apache-2.0): https://github.com/chongyangzhang92-hub/Sol-Next लाइव डेमो वीडियो पेज: https://chongyangzhang92-hub.github.io/Sol-Next/demo.html रिलीज़ व MP4 (v0.1.0-beta, केवल...</description>
     <category>Developer Tools</category>
+  </item>
+  <item>
+    <title>Almost every great Black Friday deal is still available</title>
+    <link>https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas</link>
+    <guid>https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas</guid>
+    <pubDate>Sun, 29 Nov 2026 00:29:18 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>Govee’s smart outdoor lights are 30 percent off just in time for the holidays</title>
+    <link>https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale</link>
+    <guid>https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale</guid>
+    <pubDate>Sat, 28 Nov 2026 21:15:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
+    <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
+    <guid>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</guid>
+    <pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
+    <description>Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>A tech girlie’s Black Friday guide to fabulous nails</title>
+    <link>https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday</link>
+    <guid>https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday</guid>
+    <pubDate>Sat, 28 Nov 2026 20:15:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>People are pissed about Shrek 5’s new look</title>
+    <link>https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look</link>
+    <guid>https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look</guid>
+    <pubDate>Sat, 28 Nov 2026 20:04:57 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters&apos; classic looks. People had already been grumbling about the more modern...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>Birdbuddy’s latest smart feeders are still at their low Black Friday prices</title>
+    <link>https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale</link>
+    <guid>https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale</guid>
+    <pubDate>Sat, 28 Nov 2026 19:15:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>Samsung is testing a feature that changes the angle of photos you’ve already taken</title>
+    <link>https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</link>
+    <guid>https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</guid>
+    <pubDate>Sat, 28 Nov 2026 18:54:58 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you&apos;ve taken it. The code is part of Samsung&apos;s...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>You can save $20 on Nimble’s splittable 10,000mAh power bank right now</title>
+    <link>https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale</link>
+    <guid>https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale</guid>
+    <pubDate>Sat, 28 Nov 2026 18:15:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</title>
+    <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</link>
+    <guid>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</guid>
+    <pubDate>Sat, 28 Nov 2026 17:46:47 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
+    <description>After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>You can get a Pixel 11 Pro for what flagship phones used to cost</title>
+    <link>https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale</link>
+    <guid>https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale</guid>
+    <pubDate>Sat, 28 Nov 2026 17:15:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend...</description>
+    <category>Tech Industry</category>
   </item>
   <item>
     <title>Here’s what other Verge readers bought during Black Friday</title>
@@ -103,7 +193,7 @@
     <guid>https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday</guid>
     <pubDate>Sat, 28 Nov 2026 16:17:05 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price plays a major factor, unsurprisingly, but for the...</description>
+    <description>We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price is a major factor, unsurprisingly, but for the holidays,...</description>
     <category>Tech Industry</category>
   </item>
   <item>
@@ -116,33 +206,6 @@
     <category>Tech Industry</category>
   </item>
   <item>
-    <title>Almost every great Black Friday deal is still happening this weekend</title>
-    <link>https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas</link>
-    <guid>https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas</guid>
-    <pubDate>Sat, 28 Nov 2026 15:17:57 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>Kodak’s adorable Charmera keychain camera is on sale for just $30</title>
-    <link>https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026</link>
-    <guid>https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026</guid>
-    <pubDate>Sat, 28 Nov 2026 15:13:51 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera. As my colleague Andrew Liszewski pointed out in his review, the tiny retro keychain camera takes...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>Here are the best Black Friday deals you can still grab for $30 or less</title>
-    <link>https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026</link>
-    <guid>https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026</guid>
-    <pubDate>Sat, 28 Nov 2026 14:03:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Black Friday. For just $8, for...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
     <title>Sakana AI’s CEO says its homegrown models are about more than Japan’s national security</title>
     <link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
     <guid>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</guid>
@@ -152,24 +215,6 @@
     <category>AI</category>
   </item>
   <item>
-    <title>The Alexa Photo Frame is the Echo Show without the bits you hate</title>
-    <link>https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review</link>
-    <guid>https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review</guid>
-    <pubDate>Sat, 28 Nov 2026 14:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>I have to face facts: I&apos;m a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of his 12 years of school. He loved it, but one reaction...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>Here’s how to make that new Black Friday TV look its best</title>
-    <link>https://www.theverge.com/tech/1042700/change-these-tv-settings</link>
-    <guid>https://www.theverge.com/tech/1042700/change-these-tv-settings</guid>
-    <pubDate>Sat, 28 Nov 2026 13:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>It&apos;s the season of great deals on TVs. But once you get a new one home and set it up in your living room, it might not meet expectations when you turn it on. Maybe it&apos;s overly bright, or things...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
     <title>pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts</title>
     <link>https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html</link>
     <guid>https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html</guid>
@@ -177,33 +222,6 @@
     <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
     <description>Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. &quot;A cyber attack targeting...</description>
     <category>Security</category>
-  </item>
-  <item>
-    <title>The M5 MacBook Air just got its biggest discount since Apple raised the price</title>
-    <link>https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale</link>
-    <guid>https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale</guid>
-    <pubDate>Sat, 28 Nov 2026 03:30:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>The absolute best Black Friday deals you can still get</title>
-    <link>https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas</link>
-    <guid>https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas</guid>
-    <pubDate>Sat, 28 Nov 2026 03:28:32 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>Editor’s note: It’s no longer Black Friday, but given how many great deals are still happening, the shopping holiday didn’t really go away overnight. Still, we’ve focused our attention to a new...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>We found 60-odd Black Friday deals we love for $100 or less</title>
-    <link>https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026</link>
-    <guid>https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026</guid>
-    <pubDate>Sat, 28 Nov 2026 01:30:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to...</description>
-    <category>Tech Industry</category>
   </item>
   <item>
     <title>Friday Squid Blogging: Giant Squid in Newfoundland</title>
@@ -257,24 +275,6 @@
     <pubDate>Fri, 27 Nov 2026 10:48:47 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">MIT Tech Review</source>
     <description>Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting...</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>How to Keep Your Security Picture Current When Attackers Move at AI Speed</title>
-    <link>https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html</link>
-    <guid>https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html</guid>
-    <pubDate>Fri, 27 Nov 2026 10:32:18 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>How cutting-edge prosthetics can help probe the human mind</title>
-    <link>https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/</link>
-    <guid>https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/</guid>
-    <pubDate>Fri, 27 Nov 2026 10:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">MIT Tech Review</source>
-    <description>Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and...</description>
     <category>AI</category>
   </item>
 </channel>
