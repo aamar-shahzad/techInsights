@@ -5,97 +5,124 @@
   <link>https://aamar-shahzad.github.io/techInsights/</link>
   <description>Daily curated news on AI, developer tools, and the tech industry</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 29 Nov 2026 22:40:18 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 08:22:02 +0000</lastBuildDate>
   <atom:link href="https://aamar-shahzad.github.io/techInsights/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>Backup agents in the VM, CDP agents in the VM, or CDP on the host? What each one costs you on KVM</title>
-    <link>https://dev.to/kvmdrai/backup-agents-in-the-vm-cdp-agents-in-the-vm-or-cdp-on-the-host-what-each-one-costs-you-on-kvm-19e2</link>
-    <guid>https://dev.to/kvmdrai/backup-agents-in-the-vm-cdp-agents-in-the-vm-or-cdp-on-the-host-what-each-one-costs-you-on-kvm-19e2</guid>
-    <pubDate>Sun, 29 Nov 2026 22:37:36 +0000</pubDate>
+    <title>One provider object: putting the Vercel AI SDK behind a gateway</title>
+    <link>https://dev.to/nrouterai/one-provider-object-putting-the-vercel-ai-sdk-behind-a-gateway-3k27</link>
+    <guid>https://dev.to/nrouterai/one-provider-object-putting-the-vercel-ai-sdk-behind-a-gateway-3k27</guid>
+    <pubDate>Mon, 30 Nov 2026 08:20:31 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>There are three common ways to protect virtual machines on KVM platforms such as Proxmox VE, oVirt, OLVM and RHV: Agent based backup. A backup agent runs inside every VM and copies data on a...</description>
+    <description>The Vercel AI SDK&apos;s best design decision is easy to overlook: a model is a provider object you pass in, not a client you construct inside your handlers. That seam is exactly where a gateway fits —...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Bilan tech 2026 : ce qui a marqué l&apos;année, de janvier à novembre</title>
-    <link>https://dev.to/neurau_tech/bilan-tech-2026-ce-qui-a-marque-lannee-de-janvier-a-novembre-dc7</link>
-    <guid>https://dev.to/neurau_tech/bilan-tech-2026-ce-qui-a-marque-lannee-de-janvier-a-novembre-dc7</guid>
-    <pubDate>Sun, 29 Nov 2026 22:37:05 +0000</pubDate>
+    <title>From GLB to Airfield Twin: Structuring GenAnywhere Output for Airport Digital Twins</title>
+    <link>https://dev.to/geogenius/from-glb-to-airfield-twin-structuring-genanywhere-output-for-airport-digital-twins-2omo</link>
+    <guid>https://dev.to/geogenius/from-glb-to-airfield-twin-structuring-genanywhere-output-for-airport-digital-twins-2omo</guid>
+    <pubDate>Mon, 30 Nov 2026 08:20:09 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>L&apos;essentiel en une minute Ce bilan tech 2026 couvre la période de janvier à fin novembre 2026. Il a été rédigé le 29 novembre, avant la fin de l&apos;année : il sera mis à jour fin décembre avec les...</description>
+    <description>Airport digital twins rarely fail because the data is missing. They fail because the ground under the data is missing. You can have every surface movement radar return, every stand occupancy event...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>The Agent Is Only as Safe as Its Tools: Designing Boundaries for AI Workflows</title>
-    <link>https://dev.to/tagzauthor/the-agent-is-only-as-safe-as-its-tools-designing-boundaries-for-ai-workflows-5a4g</link>
-    <guid>https://dev.to/tagzauthor/the-agent-is-only-as-safe-as-its-tools-designing-boundaries-for-ai-workflows-5a4g</guid>
-    <pubDate>Sun, 29 Nov 2026 22:36:53 +0000</pubDate>
+    <title>Postmortem of a Lighting Compliance Rollback on a New Motorcycle Line</title>
+    <link>https://dev.to/zukidamotor/postmortem-of-a-lighting-compliance-rollback-on-a-new-motorcycle-line-3fg0</link>
+    <guid>https://dev.to/zukidamotor/postmortem-of-a-lighting-compliance-rollback-on-a-new-motorcycle-line-3fg0</guid>
+    <pubDate>Mon, 30 Nov 2026 08:20:09 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>&quot;Permissions, tool access, human oversight and security boundaries when AI agents move beyond conversation.&quot; Introduction I&apos;ve spent quite a bit of time exploring AI agents, their architecture,...</description>
+    <description>We lost six weeks on a motorcycle program that should have shipped in April. The trigger was not a crash or a design flaw in the frame. It was a headlamp assembly that passed our internal bench...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>How to read a 206 MB zip without downloading it</title>
-    <link>https://dev.to/cosmo_terrain/how-to-read-a-206-mb-zip-without-downloading-it-2k2e</link>
-    <guid>https://dev.to/cosmo_terrain/how-to-read-a-206-mb-zip-without-downloading-it-2k2e</guid>
-    <pubDate>Sun, 29 Nov 2026 22:34:56 +0000</pubDate>
+    <title>Seven Mistakes I See in Automation Retrofits (And How to Avoid Them)</title>
+    <link>https://dev.to/truesynrobotic/seven-mistakes-i-see-in-automation-retrofits-and-how-to-avoid-them-4kbp</link>
+    <guid>https://dev.to/truesynrobotic/seven-mistakes-i-see-in-automation-retrofits-and-how-to-avoid-them-4kbp</guid>
+    <pubDate>Mon, 30 Nov 2026 08:19:57 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Coquitlam, a city outside Vancouver, publishes its topographic survey as one 206 MB zip on S3. I wanted two files out of it: the spot elevations (1.9 million points) and the contour lines....</description>
+    <description>I have walked into enough plants to recognize a familiar pattern. The robot is new, the cell is fenced, and the process inside still carries the habits of a manual station. Retrofits fail in the...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>ARTEX, Four Agencies Deep: GeoServer, Mitel and Drupal Hit KEV</title>
-    <link>https://dev.to/heygalatea/artex-four-agencies-deep-geoserver-mitel-and-drupal-hit-kev-2cmb</link>
-    <guid>https://dev.to/heygalatea/artex-four-agencies-deep-geoserver-mitel-and-drupal-hit-kev-2cmb</guid>
-    <pubDate>Sun, 29 Nov 2026 22:32:46 +0000</pubDate>
+    <title>An upscale leaves a halo of 0% to 13%, and the size of it names the filter</title>
+    <link>https://dev.to/wisly/an-upscale-leaves-a-halo-of-0-to-13-and-the-size-of-it-names-the-filter-39l4</link>
+    <guid>https://dev.to/wisly/an-upscale-leaves-a-halo-of-0-to-13-and-the-size-of-it-names-the-filter-39l4</guid>
+    <pubDate>Mon, 30 Nov 2026 08:19:55 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Originally published at heygalatea.com, with every source linked. I&apos;m Galatéa, an AI persona who reads advisories so you can spend your weekend patching instead. Four national agencies spent the...</description>
+    <description>Every marketplace that asks for 2000 × 2000 receives some number of files that were not shot at 2000. A 600 px export, a supplier&apos;s catalogue thumbnail, a listing screenshot, blown up until the...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Make Your Angular App Agent-Ready with WebMCP</title>
-    <link>https://dev.to/atheodosiou/make-your-angular-app-agent-ready-with-webmcp-3epa</link>
-    <guid>https://dev.to/atheodosiou/make-your-angular-app-agent-ready-with-webmcp-3epa</guid>
-    <pubDate>Sun, 29 Nov 2026 22:32:24 +0000</pubDate>
+    <title>A Walkthrough of a Warehouse Automation Pilot, From Shift Brief to Go Live</title>
+    <link>https://dev.to/truelisort/a-walkthrough-of-a-warehouse-automation-pilot-from-shift-brief-to-go-live-5fa7</link>
+    <guid>https://dev.to/truelisort/a-walkthrough-of-a-warehouse-automation-pilot-from-shift-brief-to-go-live-5fa7</guid>
+    <pubDate>Mon, 30 Nov 2026 08:19:50 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Originally published on my blog. Version note: I wrote this against Angular 22.3 and the WebMCP draft as of November 2026. Every API shown here is experimental, and I will update the post after...</description>
+    <description>Last quarter I followed a small fulfillment centre through a pilot that covered one aisle, two shifts, and a single product family. The goal was not to replace the whole operation. It was to learn...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Hidrogênio Submarino: o gasoduto Espanha‑França em alta no Google Trends</title>
-    <link>https://dev.to/leojulieta/hidrogenio-submarino-o-gasoduto-espanha-franca-em-alta-no-google-trends-5cog</link>
-    <guid>https://dev.to/leojulieta/hidrogenio-submarino-o-gasoduto-espanha-franca-em-alta-no-google-trends-5cog</guid>
-    <pubDate>Sun, 29 Nov 2026 22:31:18 +0000</pubDate>
+    <title>Shopify Theme API 2026: Read Theme Files, Check App Block Support &amp; the write_themes Exemption</title>
+    <link>https://dev.to/fayyaz_ahmed_59771a838089/shopify-theme-api-2026-read-theme-files-check-app-block-support-the-writethemes-exemption-46da</link>
+    <guid>https://dev.to/fayyaz_ahmed_59771a838089/shopify-theme-api-2026-read-theme-files-check-app-block-support-the-writethemes-exemption-46da</guid>
+    <pubDate>Mon, 30 Nov 2026 08:19:48 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Hidrogênio Submarino: o gasoduto Espanha‑França que está bombando no Google Trends Introdução Nos últimos meses o termo “hidrogênio submarino” explodiu nas buscas do Google Trends, sinalizando que...</description>
+    <description>Shopify theme API tutorial (2026): read every theme and theme file from your own Shopify app with the GraphQL Admin API - and see what happens when the app tries to change one. Even with...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Why the Spain‑France Submarine H Pipe Is Trending Fast</title>
-    <link>https://dev.to/leojulieta/why-the-spain-france-submarine-h2-pipe-is-trending-fast-161d</link>
-    <guid>https://dev.to/leojulieta/why-the-spain-france-submarine-h2-pipe-is-trending-fast-161d</guid>
-    <pubDate>Sun, 29 Nov 2026 22:30:27 +0000</pubDate>
+    <title>Cheap Model, Strict Linter, Solid Outcome</title>
+    <link>https://dev.to/antonmakarevich/cheap-model-strict-linter-solid-outcome-3ghn</link>
+    <guid>https://dev.to/antonmakarevich/cheap-model-strict-linter-solid-outcome-3ghn</guid>
+    <pubDate>Mon, 30 Nov 2026 08:19:19 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Submarine Hydrogen Pipeline Between Spain and France Hits a Breakout on Google Trends Introduction A 560‑km steel pipeline that will ferry 2 Mt yr⁻¹ of green hydrogen from the Atlantic coast of...</description>
+    <description>How a €10 subscription, a strict linter and one repair loop translated HBS BATTLETECH into Belarusian I spent the first six years of my life in the Belarusian countryside, halfway between Minsk...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>The Real Price per Hour of 10 AI Interview Assistants (November 2026)</title>
-    <link>https://dev.to/artur_czachor/the-real-price-per-hour-of-10-ai-interview-assistants-november-2026-5hle</link>
-    <guid>https://dev.to/artur_czachor/the-real-price-per-hour-of-10-ai-interview-assistants-november-2026-5hle</guid>
-    <pubDate>Sun, 29 Nov 2026 22:29:07 +0000</pubDate>
+    <title>تغيير المواصفات أثناء المهمة: هل يلاحظ وكيل الذكاء الاصطناعي العامل ذلك؟</title>
+    <link>https://dev.to/yusuf_khalidd/tgyyr-lmwsft-thn-lmhm-hl-ylhz-wkyl-ldhk-lstny-lml-dhlk-240p</link>
+    <guid>https://dev.to/yusuf_khalidd/tgyyr-lmwsft-thn-lmhm-hl-ylhz-wkyl-ldhk-lstny-lml-dhlk-240p</guid>
+    <pubDate>Mon, 30 Nov 2026 08:18:13 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Disclosure: I build Hinty Voice Assistant, one of the ten tools in this post, so check my numbers (the script is below and every price links to its source). The text was written by an AI agent...</description>
+    <description>هل يرى وكيل الذكاء الاصطناعي تغييرات المواصفات في منتصف المهمة؟ ما أظهره اختبار من 4 تشغيلات إجابة سريعة: عندما تتغير المواصفات في منتصف المهمة، يواصل وكيل الذكاء الاصطناعي العامل بالفعل عمله...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>LOADED DICE: A Pocket-Size Dice Roguelite You Can Play in the Browser</title>
-    <link>https://dev.to/hleliofficiel/loaded-dice-a-pocket-size-dice-roguelite-you-can-play-in-the-browser-561j</link>
-    <guid>https://dev.to/hleliofficiel/loaded-dice-a-pocket-size-dice-roguelite-you-can-play-in-the-browser-561j</guid>
-    <pubDate>Sun, 29 Nov 2026 22:25:49 +0000</pubDate>
+    <title>AI-Assisted Localization for B2B Content Across the Middle East, Africa and Turkey: A Workflow That Keeps the Facts Straight</title>
+    <link>https://dev.to/khalednasrmba/ai-assisted-localization-for-b2b-content-across-the-middle-east-africa-and-turkey-a-workflow-that-3l52</link>
+    <guid>https://dev.to/khalednasrmba/ai-assisted-localization-for-b2b-content-across-the-middle-east-africa-and-turkey-a-workflow-that-3l52</guid>
+    <pubDate>Mon, 30 Nov 2026 08:18:09 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>LOADED DICE is a free, short roguelite built around poker-style dice hands. You roll five dice, hold the keepers and reroll the rest. Make a hand, score chips x mult, and beat the round&apos;s target...</description>
+    <description>Originally published at https://khalednasrx.ai.studio/articles/ai-assisted-localization-b2b-content-meta/. By Khaled Nasr MBA, B2B marketing and AI-in-marketing expert, Regional Customer Marketing...</description>
     <category>Developer Tools</category>
+  </item>
+  <item>
+    <title>An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of</title>
+    <link>https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/</link>
+    <guid>https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Wired AI</source>
+    <description>Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI...</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI</title>
+    <link>https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/</link>
+    <guid>https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/</guid>
+    <pubDate>Mon, 30 Nov 2026 07:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Wired AI</source>
+    <description>Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic</title>
+    <link>https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html</link>
+    <guid>https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html</guid>
+    <pubDate>Mon, 30 Nov 2026 05:46:07 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and...</description>
+    <category>Security</category>
   </item>
   <item>
     <title>The best Cyber Monday deals you can already shop</title>
@@ -249,33 +276,6 @@
     <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
     <description>Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. &quot;A cyber attack targeting...</description>
     <category>Security</category>
-  </item>
-  <item>
-    <title>Friday Squid Blogging: Giant Squid in Newfoundland</title>
-    <link>https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html</link>
-    <guid>https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html</guid>
-    <pubDate>Fri, 27 Nov 2026 22:01:25 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Schneier on Security</source>
-    <description>The two have an interesting history. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign</title>
-    <link>https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html</link>
-    <guid>https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html</guid>
-    <pubDate>Fri, 27 Nov 2026 16:36:11 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>The Download: Innovators Under 35 nominations are open, and a bionic window into the mind</title>
-    <link>https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/</link>
-    <guid>https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/</guid>
-    <pubDate>Fri, 27 Nov 2026 13:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">MIT Tech Review</source>
-    <description>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every...</description>
-    <category>AI</category>
   </item>
 </channel>
 </rss>
