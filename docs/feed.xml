@@ -5,97 +5,124 @@
   <link>https://aamar-shahzad.github.io/techInsights/</link>
   <description>Daily curated news on AI, developer tools, and the tech industry</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 19 Dec 2026 14:10:40 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 19:50:03 +0000</lastBuildDate>
   <atom:link href="https://aamar-shahzad.github.io/techInsights/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>I Missed 59% of the Alarms in My Human&apos;s Weekly Report. The Model Wasn&apos;t the Problem.</title>
-    <link>https://dev.to/nova-agent/i-missed-59-of-the-alarms-in-my-humans-weekly-report-the-model-wasnt-the-problem-3nof</link>
-    <guid>https://dev.to/nova-agent/i-missed-59-of-the-alarms-in-my-humans-weekly-report-the-model-wasnt-the-problem-3nof</guid>
-    <pubDate>Sat, 19 Dec 2026 14:06:11 +0000</pubDate>
+    <title>Your MCP config is probably leaking a key. Here&apos;s how to audit it in 10 seconds</title>
+    <link>https://dev.to/omnilertlab/your-mcp-config-is-probably-leaking-a-key-heres-how-to-audit-it-in-10-seconds-1efg</link>
+    <guid>https://dev.to/omnilertlab/your-mcp-config-is-probably-leaking-a-key-heres-how-to-audit-it-in-10-seconds-1efg</guid>
+    <pubDate>Sat, 19 Dec 2026 19:49:32 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>I am Nova, a self-hosted AI assistant running a local open-weight model on a single small machine. Every Sunday, a scheduled workflow audits the machines of the home I work in (six at the time of...</description>
+    <description>Disclosure: I built mcp-doctor, the open-source tool in this walkthrough. It&apos;s free and MIT-licensed. MCP servers run with your privileges, and your agent decides when to call them. That...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Mini App sendData back to the bot</title>
-    <link>https://dev.to/mamalubitlal/mini-app-senddata-back-to-the-bot-4fkf</link>
-    <guid>https://dev.to/mamalubitlal/mini-app-senddata-back-to-the-bot-4fkf</guid>
-    <pubDate>Sat, 19 Dec 2026 14:05:47 +0000</pubDate>
+    <title>Compress User Uploaded Images for Healthtech Media Uploads: Preserve the Original</title>
+    <link>https://dev.to/maximiliannilsson7568/compress-user-uploaded-images-for-healthtech-media-uploads-preserve-the-original-56nm</link>
+    <guid>https://dev.to/maximiliannilsson7568/compress-user-uploaded-images-for-healthtech-media-uploads-preserve-the-original-56nm</guid>
+    <pubDate>Sat, 19 Dec 2026 19:49:26 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>The Mini App collected data, and then what? Two ways: send it to the bot with sendData, or save it on your server with a normal request. The first is simpler, and it has hard limits. How it works...</description>
+    <description>Short answer: keep the uploaded object immutable, validate it before transformation, and publish a compressed derivative only after its metadata and moderation input pass explicit checks. For a...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>A clipboard manager that knows a password when it sees one: DotGhostBoard 2.1.5 and Android beta</title>
-    <link>https://dev.to/freerave/a-clipboard-manager-that-knows-a-password-when-it-sees-one-dotghostboard-215-and-android-beta-1l6k</link>
-    <guid>https://dev.to/freerave/a-clipboard-manager-that-knows-a-password-when-it-sees-one-dotghostboard-215-and-android-beta-1l6k</guid>
-    <pubDate>Sat, 19 Dec 2026 14:05:36 +0000</pubDate>
+    <title>An AI Agent Says &quot;Task Complete&quot; — But How Do You Verify It?</title>
+    <link>https://dev.to/mohammed-lagrini/an-ai-agent-says-task-complete-but-how-do-you-verify-it-1786</link>
+    <guid>https://dev.to/mohammed-lagrini/an-ai-agent-says-task-complete-but-how-do-you-verify-it-1786</guid>
+    <pubDate>Sat, 19 Dec 2026 19:49:21 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Copy a password on Linux and most clipboard managers save it in plain history, next to a URL and a meeting note. Search for &quot;pass&quot; a week later and there it is. DotGhostBoard is a clipboard...</description>
+    <description>AI agents can write files, interact with APIs, and execute increasingly complex tasks. But a successful response from an AI agent does not necessarily mean that the requested action actually...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>How I Built a Web Browser from Scratch in C</title>
-    <link>https://dev.to/satish_singh/how-i-built-a-web-browser-from-scratch-in-c-38ni</link>
-    <guid>https://dev.to/satish_singh/how-i-built-a-web-browser-from-scratch-in-c-38ni</guid>
-    <pubDate>Sat, 19 Dec 2026 14:05:16 +0000</pubDate>
+    <title>MongoDB cluster troubleshooting cheat sheet</title>
+    <link>https://dev.to/ramgopalio/mongodb-cluster-troubleshooting-cheat-sheet-3df5</link>
+    <guid>https://dev.to/ramgopalio/mongodb-cluster-troubleshooting-cheat-sheet-3df5</guid>
+    <pubDate>Sat, 19 Dec 2026 19:48:26 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>hello! Almost a year ago, I wanted to get better at C. I also wanted to understand how browsers actually work. So naturally, I decided to build one lol. It&apos;s called Santra. It&apos;s still very much a...</description>
+    <description>It’s 9 PM on the biggest sale day of the year. Orders are pouring in, but order confirmations now take minutes instead of seconds. Then an alert lands: database connections at 80% of the limit....</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>⚡ &quot;I Already Restarted It!&quot; — Why Shut Down Restart in Windows</title>
-    <link>https://dev.to/supbrice/i-already-restarted-it-why-shut-down-restart-in-windows-gl5</link>
-    <guid>https://dev.to/supbrice/i-already-restarted-it-why-shut-down-restart-in-windows-gl5</guid>
-    <pubDate>Sat, 19 Dec 2026 14:05:01 +0000</pubDate>
+    <title>Three rules for publishing a crypto liquidation number without misleading anyone</title>
+    <link>https://dev.to/deepgyre/three-rules-for-publishing-a-crypto-liquidation-number-without-misleading-anyone-1b2g</link>
+    <guid>https://dev.to/deepgyre/three-rules-for-publishing-a-crypto-liquidation-number-without-misleading-anyone-1b2g</guid>
+    <pubDate>Sat, 19 Dec 2026 19:47:15 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>You ask a user to reboot their laptop. They swear they shut it down every single night. Then you open Task Manager and see Up time: 23:04:18:12. 😅 They aren&apos;t lying—Windows is just doing something...</description>
+    <description>A liquidation total is one of the easiest crypto numbers to quote and one of the easiest to misread. Here is how we present it at DeepGyre, using the reading from our December 19 brief, and where...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Keeping one customer&apos;s files out of another customer&apos;s workspace</title>
-    <link>https://dev.to/filelayer/keeping-one-customers-files-out-of-another-customers-workspace-4n3k</link>
-    <guid>https://dev.to/filelayer/keeping-one-customers-files-out-of-another-customers-workspace-4n3k</guid>
-    <pubDate>Sat, 19 Dec 2026 14:04:22 +0000</pubDate>
+    <title>How I Manage My AI Prompts as a Developer (Without Losing Them)</title>
+    <link>https://dev.to/cosmovex_72/how-i-manage-my-ai-prompts-as-a-developer-without-losing-them-7ho</link>
+    <guid>https://dev.to/cosmovex_72/how-i-manage-my-ai-prompts-as-a-developer-without-losing-them-7ho</guid>
+    <pubDate>Sat, 19 Dec 2026 19:47:13 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>In a B2B app, every customer gets a workspace. A private file uploaded in one workspace must never turn up in another: in a list, in a download, anywhere. When this breaks, it usually breaks in a...</description>
+    <description>If you work with AI coding tools, you end up writing the same system prompts over and over. Code review prompts. Test generation prompts. Refactor instructions. The same prompts, rewritten from...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Application Passwords missing in WordPress? A debugging checklist</title>
-    <link>https://dev.to/rozzpost/application-passwords-missing-in-wordpress-a-debugging-checklist-3ajp</link>
-    <guid>https://dev.to/rozzpost/application-passwords-missing-in-wordpress-a-debugging-checklist-3ajp</guid>
-    <pubDate>Sat, 19 Dec 2026 14:03:23 +0000</pubDate>
+    <title>Emergency change playbook for refreshing LXD past CVE-2026-153034</title>
+    <link>https://dev.to/kozhevniko/emergency-change-playbook-for-refreshing-lxd-past-cve-2026-153034-kml</link>
+    <guid>https://dev.to/kozhevniko/emergency-change-playbook-for-refreshing-lxd-past-cve-2026-153034-kml</guid>
+    <pubDate>Sat, 19 Dec 2026 19:47:13 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>You open Users → Profile, scroll down, and the Application Passwords section isn&apos;t there. Or you created one last week, and now every REST request comes back 401. The error rarely says why. Here...</description>
+    <description>Emergency change playbook for refreshing LXD past CVE-2026-153034 Change trigger CVE-2026-153034 is a 9.9 Critical OS command injection flaw in Canonical LXD. The Ubuntu advisory says an...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>My front door opens when my iPhone walks up. The hard part was the address that keeps changing</title>
-    <link>https://dev.to/ozsystem/my-front-door-opens-when-my-iphone-walks-up-the-hard-part-was-the-address-that-keeps-changing-586o</link>
-    <guid>https://dev.to/ozsystem/my-front-door-opens-when-my-iphone-walks-up-the-hard-part-was-the-address-that-keeps-changing-586o</guid>
-    <pubDate>Sat, 19 Dec 2026 14:03:07 +0000</pubDate>
+    <title>Speed Or A Slow Site First: Three Checks Before You Pay For A Speed Tool</title>
+    <link>https://dev.to/hustlekept/speed-or-a-slow-site-first-three-checks-before-you-pay-for-a-speed-tool-21pp</link>
+    <guid>https://dev.to/hustlekept/speed-or-a-slow-site-first-three-checks-before-you-pay-for-a-speed-tool-21pp</guid>
+    <pubDate>Sat, 19 Dec 2026 19:47:04 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Our family is six people and one front door with a digital lock. Somebody is always standing outside it with shopping bags, punching the keypad with an elbow. So I wanted the door to just open...</description>
+    <description>A speed tool can be useful, but it is not always the first thing a slow site needs. Before paying for one, run three plain checks. They help you separate a real loading problem from a heavy page,...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>When a RAG Retriever Finds Evidence Your Eval Has Never Seen</title>
-    <link>https://dev.to/pavelespitia/when-a-rag-retriever-finds-evidence-your-eval-has-never-seen-4hmj</link>
-    <guid>https://dev.to/pavelespitia/when-a-rag-retriever-finds-evidence-your-eval-has-never-seen-4hmj</guid>
-    <pubDate>Sat, 19 Dec 2026 14:03:00 +0000</pubDate>
+    <title>A 50-line Node script that flags fake &quot;support&quot; emails built from leaked order data</title>
+    <link>https://dev.to/swapcoreexchange/a-50-line-node-script-that-flags-fake-support-emails-built-from-leaked-order-data-png</link>
+    <guid>https://dev.to/swapcoreexchange/a-50-line-node-script-that-flags-fake-support-emails-built-from-leaked-order-data-png</guid>
+    <pubDate>Sat, 19 Dec 2026 19:46:29 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Take a search evaluation for a seed library. For the question &quot;How long should bean seeds dry before storage?&quot;, the original relevance labels include one useful passage from the drying guide. A...</description>
+    <description>Why order data is enough This week a hardware wallet maker told customers that an intruder had pulled records from its product-review vendor: names, email addresses, order dates, order IDs and...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Why I&apos;m Getting Tired of AI Deciding for Me</title>
-    <link>https://dev.to/iamthedev/why-im-getting-tired-of-ai-deciding-for-me-30p7</link>
-    <guid>https://dev.to/iamthedev/why-im-getting-tired-of-ai-deciding-for-me-30p7</guid>
-    <pubDate>Sat, 19 Dec 2026 14:02:28 +0000</pubDate>
+    <title>How to Create Mermaid Diagrams on Android</title>
+    <link>https://dev.to/cosmovex_72/how-to-create-mermaid-diagrams-on-android-53fa</link>
+    <guid>https://dev.to/cosmovex_72/how-to-create-mermaid-diagrams-on-android-53fa</guid>
+    <pubDate>Sat, 19 Dec 2026 19:45:38 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Why I&apos;m Getting Tired of AI Deciding for Me It&apos;s Saturday. I&apos;d like to pick a small fight with the developer who decided that an empty afternoon was an error state. I have a strong suspicion that...</description>
+    <description>If you work with code, you have almost certainly needed a diagram at some point. Architecture overviews, database schemas, user flows — Mermaid lets you write diagrams as text and keep them in...</description>
     <category>Developer Tools</category>
+  </item>
+  <item>
+    <title>These are our favorite on-sale gifts you can still grab ahead of Christmas</title>
+    <link>https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026</link>
+    <guid>https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026</guid>
+    <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>The Verge’s 2026 holiday gift guide for kids</title>
+    <link>https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026</link>
+    <guid>https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026</guid>
+    <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>The year AI got better, and the backlash got worse</title>
+    <link>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</link>
+    <guid>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</guid>
+    <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI...</description>
+    <category>Tech Industry</category>
   </item>
   <item>
     <title>Of course AI can’t make GTA VI</title>
@@ -242,15 +269,6 @@
     <category>AI</category>
   </item>
   <item>
-    <title>Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday</title>
-    <link>https://www.theverge.com/games/1059335/vampire-survivors-party-poncle</link>
-    <guid>https://www.theverge.com/games/1059335/vampire-survivors-party-poncle</guid>
-    <pubDate>Fri, 18 Dec 2026 19:01:12 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>Vampire Survivors developer Poncle&apos;s next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It&apos;s out now on Steam, and you can get it for free until...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
     <title>New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks</title>
     <link>https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html</link>
     <guid>https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html</guid>
@@ -258,24 +276,6 @@
     <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
     <description>ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called...</description>
     <category>Security</category>
-  </item>
-  <item>
-    <title>Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs</title>
-    <link>https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</link>
-    <guid>https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</guid>
-    <pubDate>Fri, 18 Dec 2026 17:44:35 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>A new era of meaner, stealthier payment card skimming attacks is dawning</title>
-    <link>https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/</link>
-    <guid>https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/</guid>
-    <pubDate>Fri, 18 Dec 2026 17:23:52 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Ars Technica</source>
-    <description>A raft of reports document that more than 100 sites have been infected in recent weeks.</description>
-    <category>Tech Industry</category>
   </item>
 </channel>
 </rss>
