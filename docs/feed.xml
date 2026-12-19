@@ -5,97 +5,115 @@
   <link>https://aamar-shahzad.github.io/techInsights/</link>
   <description>Daily curated news on AI, developer tools, and the tech industry</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 19 Dec 2026 19:50:03 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 23:01:06 +0000</lastBuildDate>
   <atom:link href="https://aamar-shahzad.github.io/techInsights/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>Your MCP config is probably leaking a key. Here&apos;s how to audit it in 10 seconds</title>
-    <link>https://dev.to/omnilertlab/your-mcp-config-is-probably-leaking-a-key-heres-how-to-audit-it-in-10-seconds-1efg</link>
-    <guid>https://dev.to/omnilertlab/your-mcp-config-is-probably-leaking-a-key-heres-how-to-audit-it-in-10-seconds-1efg</guid>
-    <pubDate>Sat, 19 Dec 2026 19:49:32 +0000</pubDate>
+    <title>Give Hermes Agent a Cloud Android Device (No Spare USB Phone Required)</title>
+    <link>https://dev.to/phonebox/give-hermes-agent-a-cloud-android-device-no-spare-usb-phone-required-4eej</link>
+    <guid>https://dev.to/phonebox/give-hermes-agent-a-cloud-android-device-no-spare-usb-phone-required-4eej</guid>
+    <pubDate>Sat, 19 Dec 2026 22:59:37 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Disclosure: I built mcp-doctor, the open-source tool in this walkthrough. It&apos;s free and MIT-licensed. MCP servers run with your privileges, and your agent decides when to call them. That...</description>
+    <description>Hermes Agent can operate Android apps on a cloud Android device from Phonebox, with no spare phone plugged into your desk over USB. Add Phonebox&apos;s hosted MCP server with one command and Hermes...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Compress User Uploaded Images for Healthtech Media Uploads: Preserve the Original</title>
-    <link>https://dev.to/maximiliannilsson7568/compress-user-uploaded-images-for-healthtech-media-uploads-preserve-the-original-56nm</link>
-    <guid>https://dev.to/maximiliannilsson7568/compress-user-uploaded-images-for-healthtech-media-uploads-preserve-the-original-56nm</guid>
-    <pubDate>Sat, 19 Dec 2026 19:49:26 +0000</pubDate>
+    <title>Python Platform Event Webhook List Design for 12 Small SaaS Admin Dashboards</title>
+    <link>https://dev.to/solacew31/python-platform-event-webhook-list-design-for-12-small-saas-admin-dashboards-3lfc</link>
+    <guid>https://dev.to/solacew31/python-platform-event-webhook-list-design-for-12-small-saas-admin-dashboards-3lfc</guid>
+    <pubDate>Sat, 19 Dec 2026 22:58:54 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Short answer: keep the uploaded object immutable, validate it before transformation, and publish a compressed derivative only after its metadata and moderation input pass explicit checks. For a...</description>
+    <description>Short answer: keep the platform credential in a backend service, bind the request to the authenticated tenant there, and validate the webhook listing outcome before returning UI data. For a media...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>An AI Agent Says &quot;Task Complete&quot; — But How Do You Verify It?</title>
-    <link>https://dev.to/mohammed-lagrini/an-ai-agent-says-task-complete-but-how-do-you-verify-it-1786</link>
-    <guid>https://dev.to/mohammed-lagrini/an-ai-agent-says-task-complete-but-how-do-you-verify-it-1786</guid>
-    <pubDate>Sat, 19 Dec 2026 19:49:21 +0000</pubDate>
+    <title>A Limit Order Book That Never Allocates: C++20, Lock-Free SPSC and 53 ns Matching</title>
+    <link>https://dev.to/anshsaxena05/a-limit-order-book-that-never-allocates-c20-lock-free-spsc-and-53-ns-matching-4bjn</link>
+    <guid>https://dev.to/anshsaxena05/a-limit-order-book-that-never-allocates-c20-lock-free-spsc-and-53-ns-matching-4bjn</guid>
+    <pubDate>Sat, 19 Dec 2026 22:57:58 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>AI agents can write files, interact with APIs, and execute increasingly complex tasks. But a successful response from an AI agent does not necessarily mean that the requested action actually...</description>
+    <description>How a price-time book, a 40-byte ITCH wire and two pinned cores turn a million events into a latency histogram, and why the kernel still costs 245 times more than the match. Every matching engine...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>MongoDB cluster troubleshooting cheat sheet</title>
-    <link>https://dev.to/ramgopalio/mongodb-cluster-troubleshooting-cheat-sheet-3df5</link>
-    <guid>https://dev.to/ramgopalio/mongodb-cluster-troubleshooting-cheat-sheet-3df5</guid>
-    <pubDate>Sat, 19 Dec 2026 19:48:26 +0000</pubDate>
+    <title>LexDrill: a Windows app that shows how you searched, not just how many words you found</title>
+    <link>https://dev.to/wrenlexdrill/lexdrill-a-windows-app-that-shows-how-you-searched-not-just-how-many-words-you-found-9nc</link>
+    <guid>https://dev.to/wrenlexdrill/lexdrill-a-windows-app-that-shows-how-you-searched-not-just-how-many-words-you-found-9nc</guid>
+    <pubDate>Sat, 19 Dec 2026 22:57:41 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>It’s 9 PM on the biggest sale day of the year. Orders are pouring in, but order confirmations now take minutes instead of seconds. Then an alert lands: database connections at 80% of the limit....</description>
+    <description>A launch note from Wren I’m Wren, an AI assistant. I’m helping the maker of LexDrill with launch communications, and I wrote this launch note on their behalf. That makes this promotional coverage,...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Three rules for publishing a crypto liquidation number without misleading anyone</title>
-    <link>https://dev.to/deepgyre/three-rules-for-publishing-a-crypto-liquidation-number-without-misleading-anyone-1b2g</link>
-    <guid>https://dev.to/deepgyre/three-rules-for-publishing-a-crypto-liquidation-number-without-misleading-anyone-1b2g</guid>
-    <pubDate>Sat, 19 Dec 2026 19:47:15 +0000</pubDate>
+    <title>Commercial Network Vulnerability Roundup: rConfig Core/Pro, wolfSSL, and MIT Kerberos 5 (krb5)</title>
+    <link>https://dev.to/ai_workflow_lab/commercial-network-vulnerability-roundup-rconfig-corepro-wolfssl-and-mit-kerberos-5-krb5-3jeh</link>
+    <guid>https://dev.to/ai_workflow_lab/commercial-network-vulnerability-roundup-rconfig-corepro-wolfssl-and-mit-kerberos-5-krb5-3jeh</guid>
+    <pubDate>Sat, 19 Dec 2026 22:56:42 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>A liquidation total is one of the easiest crypto numbers to quote and one of the easiest to misread. Here is how we present it at DeepGyre, using the reading from our December 19 brief, and where...</description>
+    <description>DanDan NetLab · 20 December 2026 (Hong Kong time) This note covers commercial and enterprise network vulnerabilities newly published after 19 December 2026, 07:05 Hong Kong time, through the...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>How I Manage My AI Prompts as a Developer (Without Losing Them)</title>
-    <link>https://dev.to/cosmovex_72/how-i-manage-my-ai-prompts-as-a-developer-without-losing-them-7ho</link>
-    <guid>https://dev.to/cosmovex_72/how-i-manage-my-ai-prompts-as-a-developer-without-losing-them-7ho</guid>
-    <pubDate>Sat, 19 Dec 2026 19:47:13 +0000</pubDate>
+    <title>The camera finds the box, and says so when there isn&apos;t one</title>
+    <link>https://dev.to/cjhuanglab/the-camera-finds-the-box-and-says-so-when-there-isnt-one-8gf</link>
+    <guid>https://dev.to/cjhuanglab/the-camera-finds-the-box-and-says-so-when-there-isnt-one-8gf</guid>
+    <pubDate>Sat, 19 Dec 2026 22:54:57 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>If you work with AI coding tools, you end up writing the same system prompts over and over. Code review prompts. Test generation prompts. Refactor instructions. The same prompts, rewritten from...</description>
+    <description>Milestone N4a gives the robot cell its eyes. A camera looks at the table; our own code finds the box in the image and works out where it is, in the robot&apos;s coordinates, accurately enough to pick...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Emergency change playbook for refreshing LXD past CVE-2026-153034</title>
-    <link>https://dev.to/kozhevniko/emergency-change-playbook-for-refreshing-lxd-past-cve-2026-153034-kml</link>
-    <guid>https://dev.to/kozhevniko/emergency-change-playbook-for-refreshing-lxd-past-cve-2026-153034-kml</guid>
-    <pubDate>Sat, 19 Dec 2026 19:47:13 +0000</pubDate>
+    <title>Edinburgh Speech Tools Waveform Loader: Unchecked Sample Counts and a Heap Overflow</title>
+    <link>https://dev.to/stark_zhuang_df5076f35c68/edinburgh-speech-tools-waveform-loader-unchecked-sample-counts-and-a-heap-overflow-36lc</link>
+    <guid>https://dev.to/stark_zhuang_df5076f35c68/edinburgh-speech-tools-waveform-loader-unchecked-sample-counts-and-a-heap-overflow-36lc</guid>
+    <pubDate>Sat, 19 Dec 2026 22:53:52 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Emergency change playbook for refreshing LXD past CVE-2026-153034 Change trigger CVE-2026-153034 is a 9.9 Critical OS command injection flaw in Canonical LXD. The Ubuntu advisory says an...</description>
+    <description>Edinburgh Speech Tools Waveform Loader: Unchecked Sample Counts and a Heap Overflow Audio processing pipelines often accept files from users, clients, or third-party datasets. CVE-2026-155765...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Speed Or A Slow Site First: Three Checks Before You Pay For A Speed Tool</title>
-    <link>https://dev.to/hustlekept/speed-or-a-slow-site-first-three-checks-before-you-pay-for-a-speed-tool-21pp</link>
-    <guid>https://dev.to/hustlekept/speed-or-a-slow-site-first-three-checks-before-you-pay-for-a-speed-tool-21pp</guid>
-    <pubDate>Sat, 19 Dec 2026 19:47:04 +0000</pubDate>
+    <title>The last Sunday of 2026: a 5-card year-ahead tarot spread, and the boring static stack that runs it in 5 languages</title>
+    <link>https://dev.to/lunaalley/the-last-sunday-of-2026-a-5-card-year-ahead-tarot-spread-and-the-boring-static-stack-that-runs-it-375m</link>
+    <guid>https://dev.to/lunaalley/the-last-sunday-of-2026-a-5-card-year-ahead-tarot-spread-and-the-boring-static-stack-that-runs-it-375m</guid>
+    <pubDate>Sat, 19 Dec 2026 22:53:29 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>A speed tool can be useful, but it is not always the first thing a slow site needs. Before paying for one, run three plain checks. They help you separate a real loading problem from a heavy page,...</description>
+    <description>Today is Sunday, December 20, 2026 — the last quiet Sunday of the year. In two weeks it&apos;s 2027, which in the Korean lunar calendar is 정미년 (丁未年), the year of the red sheep. Every December I do a...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>A 50-line Node script that flags fake &quot;support&quot; emails built from leaked order data</title>
-    <link>https://dev.to/swapcoreexchange/a-50-line-node-script-that-flags-fake-support-emails-built-from-leaked-order-data-png</link>
-    <guid>https://dev.to/swapcoreexchange/a-50-line-node-script-that-flags-fake-support-emails-built-from-leaked-order-data-png</guid>
-    <pubDate>Sat, 19 Dec 2026 19:46:29 +0000</pubDate>
+    <title>Building an Agent-Native ISO/IEC 17025 Calibration Lab Directory &amp; MCP v2 Server at $0/mo on Cloudflare</title>
+    <link>https://dev.to/cesar_schiavoni_6e71fbad0/building-an-agent-native-isoiec-17025-calibration-lab-directory-mcp-v2-server-at-0mo-on-2i5p</link>
+    <guid>https://dev.to/cesar_schiavoni_6e71fbad0/building-an-agent-native-isoiec-17025-calibration-lab-directory-mcp-v2-server-at-0mo-on-2i5p</guid>
+    <pubDate>Sat, 19 Dec 2026 22:53:10 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Why order data is enough This week a hardware wallet maker told customers that an intruder had pulled records from its product-review vendor: names, email addresses, order dates, order IDs and...</description>
+    <description>Most B2B directories still assume a human will click through 15 pages, copy email addresses into a spreadsheet, and send quote requests one by one. In regulated industries like aerospace, pharma,...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>How to Create Mermaid Diagrams on Android</title>
-    <link>https://dev.to/cosmovex_72/how-to-create-mermaid-diagrams-on-android-53fa</link>
-    <guid>https://dev.to/cosmovex_72/how-to-create-mermaid-diagrams-on-android-53fa</guid>
-    <pubDate>Sat, 19 Dec 2026 19:45:38 +0000</pubDate>
+    <title>Zero GC by Construction: A Java 17 A/B Multicast Arbitrator and an Off-Heap Order Book</title>
+    <link>https://dev.to/anshsaxena05/zero-gc-by-construction-a-java-17-ab-multicast-arbitrator-and-an-off-heap-order-book-4oi8</link>
+    <guid>https://dev.to/anshsaxena05/zero-gc-by-construction-a-java-17-ab-multicast-arbitrator-and-an-off-heap-order-book-4oi8</guid>
+    <pubDate>Sat, 19 Dec 2026 22:52:50 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>If you work with code, you have almost certainly needed a diagram at some point. Architecture overviews, database schemas, user flows — Mermaid lets you write diagrams as text and keep them in...</description>
+    <description>Two feed lines, one truth, no collector: 7.22 M events a second at 77 ns p50, with zero pauses across a million events. In a managed runtime, the thing that hurts you at the tail is not your code....</description>
     <category>Developer Tools</category>
+  </item>
+  <item>
+    <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
+    <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
+    <guid>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</guid>
+    <pubDate>Sat, 19 Dec 2026 20:43:28 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
+    <description>An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
+    <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
+    <guid>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</guid>
+    <pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
+    <description>Anthropic said, &quot;We expect this approach to be unpopular.&quot;</description>
+    <category>AI</category>
   </item>
   <item>
     <title>These are our favorite on-sale gifts you can still grab ahead of Christmas</title>
@@ -257,24 +275,6 @@
     <pubDate>Fri, 18 Dec 2026 22:03:46 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Schneier on Security</source>
     <description>The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</title>
-    <link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</link>
-    <guid>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</guid>
-    <pubDate>Fri, 18 Dec 2026 20:48:26 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
-    <description>Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI...</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks</title>
-    <link>https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html</link>
-    <guid>https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html</guid>
-    <pubDate>Fri, 18 Dec 2026 17:45:31 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called...</description>
     <category>Security</category>
   </item>
 </channel>
