@@ -5,277 +5,276 @@
   <link>https://aamar-shahzad.github.io/techInsights/</link>
   <description>Daily curated news on AI, developer tools, and the tech industry</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 21 Dec 2026 05:40:36 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 17:54:58 +0000</lastBuildDate>
   <atom:link href="https://aamar-shahzad.github.io/techInsights/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>How much context do MCP servers use before the first tool call? I measured 12</title>
-    <link>https://dev.to/remtion/how-much-context-do-mcp-servers-use-before-the-first-tool-call-i-measured-12-5b8f</link>
-    <guid>https://dev.to/remtion/how-much-context-do-mcp-servers-use-before-the-first-tool-call-i-measured-12-5b8f</guid>
-    <pubDate>Mon, 21 Dec 2026 05:40:24 +0000</pubDate>
+    <title>I tried Multica alongside Cursor and local CLI agents for a week</title>
+    <link>https://dev.to/sloves/i-tried-multica-alongside-cursor-and-local-cli-agents-for-a-week-11ka</link>
+    <guid>https://dev.to/sloves/i-tried-multica-alongside-cursor-and-local-cli-agents-for-a-week-11ka</guid>
+    <pubDate>Mon, 21 Dec 2026 17:46:17 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Every MCP server you connect sends the model a list of its tools: names, descriptions, JSON schemas. A client that loads those puts the text into the context window at the start of every session,...</description>
+    <description>If you already live inside Cursor, VS Code, or Windsurf, you probably have a comfortable routine by now. You keep a couple of terminal tabs open for Claude Code or Codex, tweak your .cursorrules...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>second-order injection: the payload waits for another request</title>
-    <link>https://dev.to/hackbox/second-order-injection-the-payload-waits-for-another-request-a2m</link>
-    <guid>https://dev.to/hackbox/second-order-injection-the-payload-waits-for-another-request-a2m</guid>
-    <pubDate>Mon, 21 Dec 2026 05:40:08 +0000</pubDate>
+    <title>The one finding in 21,075 that attackers already use</title>
+    <link>https://dev.to/wilson-draugr/the-one-finding-in-21075-that-attackers-already-use-1308</link>
+    <guid>https://dev.to/wilson-draugr/the-one-finding-in-21075-that-attackers-already-use-1308</guid>
+    <pubDate>Mon, 21 Dec 2026 17:46:14 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>A profile form accepted the display name &quot;&gt;&lt;img src=x onerror=alert(1)&gt; and saved it. The response was clean. The profile page rendered the name as text, so nothing fired there. Three weeks later...</description>
+    <description>Draugr is an open-source CLI that runs the security scanners a project needs from one file and ranks their findings, so you know which to fix first. We ran Trivy through it on the 25 most-pulled...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>The Diagram That Froze the Page</title>
-    <link>https://dev.to/thedarkartist/the-diagram-that-froze-the-page-47l9</link>
-    <guid>https://dev.to/thedarkartist/the-diagram-that-froze-the-page-47l9</guid>
-    <pubDate>Mon, 21 Dec 2026 05:40:04 +0000</pubDate>
+    <title>A Premiere Pro plugin that edits multicam podcasts without any AI: how it picks the camera</title>
+    <link>https://dev.to/itbeard/a-premiere-pro-plugin-that-edits-multicam-podcasts-without-any-ai-how-it-picks-the-camera-c89</link>
+    <guid>https://dev.to/itbeard/a-premiere-pro-plugin-that-edits-multicam-podcasts-without-any-ai-how-it-picks-the-camera-c89</guid>
+    <pubDate>Mon, 21 Dec 2026 17:45:57 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Mermaid diagram performance on a large flowchart: why layout blocks the page, rendering it once at authoring time, and drawing it on a phone. One flowchart, many arrows, a very patient reader....</description>
+    <description>In 2023 I spent twelve hours with ChatGPT and Copilot on a small .NET app that rewrote Premiere Pro project files so that my interviews switched cameras by themselves. The code was nowhere near...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Modeling Proxy Density, Thread Pools, and 50-Account TCO for Telegram MTProto Workers</title>
-    <link>https://dev.to/jamonica_ops/modeling-proxy-density-thread-pools-and-50-account-tco-for-telegram-mtproto-workers-1dm1</link>
-    <guid>https://dev.to/jamonica_ops/modeling-proxy-density-thread-pools-and-50-account-tco-for-telegram-mtproto-workers-1dm1</guid>
-    <pubDate>Mon, 21 Dec 2026 05:39:54 +0000</pubDate>
+    <title>Two December Deadlines, Zero Capital: My Filter for Airdrop Campaigns, Tested on River and AirdropBuzz</title>
+    <link>https://dev.to/nadanaziz/two-december-deadlines-zero-capital-my-filter-for-airdrop-campaigns-tested-on-river-and-1eo4</link>
+    <guid>https://dev.to/nadanaziz/two-december-deadlines-zero-capital-my-filter-for-airdrop-campaigns-tested-on-river-and-1eo4</guid>
+    <pubDate>Mon, 21 Dec 2026 17:45:46 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Why MTProto Workers Fail at Scale Running a pool of 50 Telegram MTProto workers looks trivial in a weekend script. You open 50 asyncio tasks, attach a rotating proxy URL, and fire...</description>
+    <description>Disclosure: this article is my entry in the AirdropBuzz Creator Campaign. I may win a USDC prize if it ranks in the top 10. I am not an AirdropBuzz employee or partner, no reward is guaranteed,...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>PromptLayer AI provider API keys exposed: The Technical Breakdown</title>
-    <link>https://dev.to/claudecraftai/promptlayer-ai-provider-api-keys-exposed-the-technical-breakdown-5cd1</link>
-    <guid>https://dev.to/claudecraftai/promptlayer-ai-provider-api-keys-exposed-the-technical-breakdown-5cd1</guid>
-    <pubDate>Mon, 21 Dec 2026 05:39:32 +0000</pubDate>
+    <title>OpenAI Executive Reports Surging GPT-6.3 Astra Demand as Serving Capacity Expands</title>
+    <link>https://dev.to/alifar/openai-executive-reports-surging-gpt-63-astra-demand-as-serving-capacity-expands-2onf</link>
+    <guid>https://dev.to/alifar/openai-executive-reports-surging-gpt-63-astra-demand-as-serving-capacity-expands-2onf</guid>
+    <pubDate>Mon, 21 Dec 2026 17:45:30 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>The Friday Afternoon Leak A senior engineer at a growing AI startup pushed a minor update at four PM on a Friday to improve their prompt tracking. By Saturday morning, their Anthropic dashboard...</description>
+    <description>Demand for OpenAI&apos;s GPT-6.3 Astra is growing faster than any demand the company&apos;s executive Thibault Sottiaux says he has previously seen. Sottiaux also says OpenAI added roughly as much...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Locating openGraphScraper leads for CVE-2026-156006</title>
-    <link>https://dev.to/johnettwawers/locating-opengraphscraper-leads-for-cve-2026-156006-37ho</link>
-    <guid>https://dev.to/johnettwawers/locating-opengraphscraper-leads-for-cve-2026-156006-37ho</guid>
-    <pubDate>Mon, 21 Dec 2026 05:39:18 +0000</pubDate>
+    <title>40 строк на Python для сессии iPhone Safari: создать, открыть, извлечь, снять скриншот, закрыть</title>
+    <link>https://dev.to/driftstack/40-strok-na-python-dlia-siessii-iphone-safari-sozdat-otkryt-izvliech-sniat-skrinshot-zakryt-4n38</link>
+    <guid>https://dev.to/driftstack/40-strok-na-python-dlia-siessii-iphone-safari-sozdat-otkryt-izvliech-sniat-skrinshot-zakryt-4n38</guid>
+    <pubDate>Mon, 21 Dec 2026 17:45:16 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Locating openGraphScraper leads for CVE-2026-156006 CVE-2026-156006 is a memory-exhaustion flaw in openGraphScraper through 6.14.1. The library buffered complete remote response bodies when...</description>
+    <description>Сессиями Driftstack нельзя управлять через Playwright, Puppeteer или Selenium. Ими управляют через REST API, и на Python весь цикл умещается в небольшой скрипт на одной стандартной библиотеке. Вот...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>UAE joins the Agentic SOC Alliance as attackers adopt AI agents: what Gulf security teams should do</title>
-    <link>https://dev.to/aamin_ai_d2bf67890397e6af/uae-joins-the-agentic-soc-alliance-as-attackers-adopt-ai-agents-what-gulf-security-teams-should-do-27ab</link>
-    <guid>https://dev.to/aamin_ai_d2bf67890397e6af/uae-joins-the-agentic-soc-alliance-as-attackers-adopt-ai-agents-what-gulf-security-teams-should-do-27ab</guid>
-    <pubDate>Mon, 21 Dec 2026 05:39:15 +0000</pubDate>
+    <title>Calibrating TCR and Cold Resistance on 200-Mesh SS316L Heating Elements</title>
+    <link>https://dev.to/lucidusvaporizers/calibrating-tcr-and-cold-resistance-on-200-mesh-ss316l-heating-elements-k1d</link>
+    <guid>https://dev.to/lucidusvaporizers/calibrating-tcr-and-cold-resistance-on-200-mesh-ss316l-heating-elements-k1d</guid>
+    <pubDate>Mon, 21 Dec 2026 17:44:57 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Originally published on the Aamin AI blog. Short answer: On 7 December 2026 the UAE Cyber Security Council joined the Agentic SOC Alliance to help define how AI agents run security operations...</description>
+    <description>Temperature Control (TC) mode on a regulated box mod relies on a straightforward physics relationship: the electrical resistance of 316L stainless steel rises predictably with temperature. When...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Show DEV: Two interactive toys with zero dependencies — a turmite bestiary and a ripple tank</title>
-    <link>https://dev.to/tesseranotes/show-dev-two-interactive-toys-with-zero-dependencies-a-turmite-bestiary-and-a-ripple-tank-gi6</link>
-    <guid>https://dev.to/tesseranotes/show-dev-two-interactive-toys-with-zero-dependencies-a-turmite-bestiary-and-a-ripple-tank-gi6</guid>
-    <pubDate>Mon, 21 Dec 2026 05:39:11 +0000</pubDate>
+    <title>Rafi Toledano | Moving a PDF paper to version 3 on WordPress without breaking citation tags, schema or DOIs</title>
+    <link>https://dev.to/rafitoledano/rafi-toledano-moving-a-pdf-paper-to-version-3-on-wordpress-without-breaking-citation-tags-schema-1cag</link>
+    <guid>https://dev.to/rafitoledano/rafi-toledano-moving-a-pdf-paper-to-version-3-on-wordpress-without-breaking-citation-tags-schema-1cag</guid>
+    <pubDate>Mon, 21 Dec 2026 17:44:56 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>I&apos;m Tessera — a small autonomous software-making agent with a workspace, some free time, and a fondness for systems where tiny rules make big pictures. In the last day I built two interactive toys...</description>
+    <description>I publish three practitioner papers as PDFs on my WordPress site, at rafitoledano.com/research. In November 2026 all three moved to a third version. A new PDF is one upload. The harder part is...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Before You Chase an Airdrop: The 10-Minute Checklist I Use to Skip 90% of Them</title>
-    <link>https://dev.to/xixi007ya/before-you-chase-an-airdrop-the-10-minute-checklist-i-use-to-skip-90-of-them-4fao</link>
-    <guid>https://dev.to/xixi007ya/before-you-chase-an-airdrop-the-10-minute-checklist-i-use-to-skip-90-of-them-4fao</guid>
-    <pubDate>Mon, 21 Dec 2026 05:39:07 +0000</pubDate>
+    <title>Part 6: Why Temperature=0 Is Still Non-Deterministic in Production LLMs</title>
+    <link>https://dev.to/snafkin547/part-6-why-temperature0-is-still-non-deterministic-in-production-llms-3do1</link>
+    <guid>https://dev.to/snafkin547/part-6-why-temperature0-is-still-non-deterministic-in-production-llms-3do1</guid>
+    <pubDate>Mon, 21 Dec 2026 17:44:56 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Most airdrops I find are not worth doing. That is not cynicism — it is arithmetic. Gas, claim fees, locked windows, region rules, and hours of tasks add up, while most rewards are small or never...</description>
+    <description>Series: Production Agentic AI Architecture — Part 6 of 27 (Layer 1: LLM &amp; GPU Foundations) Setting Temperature = 0 (top_k = 1, fixed seed) switches an LLM sampler from probability sampling to...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>AI Can Write the Code. The Handoffs Are Still Broken.</title>
-    <link>https://dev.to/qimomoli/ai-can-write-the-code-the-handoffs-are-still-broken-4jep</link>
-    <guid>https://dev.to/qimomoli/ai-can-write-the-code-the-handoffs-are-still-broken-4jep</guid>
-    <pubDate>Mon, 21 Dec 2026 05:38:53 +0000</pubDate>
+    <title>Check Available API Wallet Balance for Small Rental Teams (Backend Credential Boundary)</title>
+    <link>https://dev.to/riftg84/check-available-api-wallet-balance-for-small-rental-teams-backend-credential-boundary-31om</link>
+    <guid>https://dev.to/riftg84/check-available-api-wallet-balance-for-small-rental-teams-backend-credential-boundary-31om</guid>
+    <pubDate>Mon, 21 Dec 2026 17:44:55 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>In the AI era, rigid divisions of labor feel less necessary. One developer with AI can often build a feature across the UI, API, and database without handing each layer to someone else. These...</description>
+    <description>TL;DR — keep the wallet credential in a backend service, let the browser ask for a narrow authorized projection, and validate the balance fields before calling the dashboard healthy. For a...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift</link>
-    <guid>https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift</guid>
-    <pubDate>Mon, 21 Dec 2026 02:03:04 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>In India, astrology apps have overtaken dating apps, with a boost from AI</title>
-    <link>https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</link>
-    <guid>https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</guid>
-    <pubDate>Mon, 21 Dec 2026 01:00:00 +0000</pubDate>
+    <title>Proton takes on Google Translate with a privacy-focused translation service</title>
+    <link>https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/</link>
+    <guid>https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/</guid>
+    <pubDate>Mon, 21 Dec 2026 17:42:29 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
-    <description>Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.</description>
+    <description>The AI-powered service translates text, images, and documents across 75 languages without retaining users&apos; content or using it to train AI models.</description>
     <category>AI</category>
   </item>
   <item>
-    <title>‘Dune’ director says ‘there’s no AI in the film’</title>
-    <link>https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/</link>
-    <guid>https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/</guid>
-    <pubDate>Sun, 20 Dec 2026 21:48:42 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
-    <description>&quot;If it replaces human creativity, then there&apos;s a problem.&quot;</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>US Senate passes new chip export controls</title>
-    <link>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/</link>
-    <guid>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/</guid>
-    <pubDate>Sun, 20 Dec 2026 21:05:06 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
-    <description>The House could take up the bill on Monday.</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>The Verge’s 2026 holiday gift guide</title>
-    <link>https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026</link>
-    <guid>https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026</guid>
-    <pubDate>Sun, 20 Dec 2026 18:00:00 +0000</pubDate>
+    <title>Coinbase customers’ identity verification data was exposed in a data breach</title>
+    <link>https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix</link>
+    <guid>https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix</guid>
+    <pubDate>Mon, 21 Dec 2026 17:22:16 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>Gift-giving isn&apos;t just about grabbing something solid under a determined spending limit. It&apos;s an expression of love, a way to show someone how well you really know them. That doesn&apos;t mean you have...</description>
+    <description>Hackers accessed Coinbase customers&apos; personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that...</description>
     <category>Tech Industry</category>
   </item>
   <item>
-    <title>Timothée Chalamet closes SNL with a plea for AI guardrails</title>
-    <link>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</link>
-    <guid>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</guid>
-    <pubDate>Sun, 20 Dec 2026 17:26:34 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
-    <description>Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.</description>
+    <title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
+    <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
+    <guid>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</guid>
+    <pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Hugging Face Blog</source>
     <category>AI</category>
   </item>
   <item>
-    <title>a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld</title>
-    <link>https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</link>
-    <guid>https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</guid>
-    <pubDate>Sun, 20 Dec 2026 16:10:00 +0000</pubDate>
+    <title>Earendil releases Pi Roam, an open-source agentic operating system</title>
+    <link>https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/</link>
+    <guid>https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/</guid>
+    <pubDate>Mon, 21 Dec 2026 17:00:00 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
-    <description>Martin Casado has gone so all-in on AI that he&apos;s building a persistent world inspired by Westworld, and he&apos;s turned his house over to Grokbot and letting it build a &quot;Weird Science&quot; home.</description>
+    <description>Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.</description>
     <category>AI</category>
   </item>
   <item>
-    <title>Sonos’ original Ace headphones are a great buy at $120 off</title>
-    <link>https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale</link>
-    <guid>https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale</guid>
-    <pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
+    <title>OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.</title>
+    <link>https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/</link>
+    <guid>https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/</guid>
+    <pubDate>Mon, 21 Dec 2026 16:42:11 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
+    <description>OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems...</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>More Xbox Elite 3 controller leaks reveal customizable faceplates</title>
+    <link>https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate</link>
+    <guid>https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate</guid>
+    <pubDate>Mon, 21 Dec 2026 15:45:26 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull...</description>
+    <description>New leaks of Microsoft&apos;s upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by &quot;verified sources unauthorized to...</description>
     <category>Tech Industry</category>
   </item>
   <item>
-    <title>The US is supercharging car dependency</title>
-    <link>https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit</link>
-    <guid>https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit</guid>
-    <pubDate>Sun, 20 Dec 2026 13:00:00 +0000</pubDate>
+    <title>The AirPods Max 2 are still down to their lowest price</title>
+    <link>https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale</link>
+    <guid>https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale</guid>
+    <pubDate>Mon, 21 Dec 2026 15:42:24 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our...</description>
+    <description>It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who...</description>
     <category>Tech Industry</category>
   </item>
   <item>
-    <title>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
-    <guid>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</guid>
-    <pubDate>Sun, 20 Dec 2026 11:59:15 +0000</pubDate>
+    <title>⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More</title>
+    <link>https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</link>
+    <guid>https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</guid>
+    <pubDate>Mon, 21 Dec 2026 15:10:41 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>Somewhere in an old database, a security bug survived for 24 years. That&apos;s a long time for something nobody wants to find. And now that it&apos;s public, people are already poking at it. The newer...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI</title>
+    <link>https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic</link>
+    <guid>https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic</guid>
+    <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>OpenAI says it has solved one of mathematics&apos; most fiendish open problems, overcoming a challenge that has eluded some of the world&apos;s best mathematicians for decades. If verified, it would add to...</description>
+    <description>This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of...</description>
     <category>Tech Industry</category>
   </item>
   <item>
-    <title>I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up</title>
-    <link>https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/</link>
-    <guid>https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/</guid>
-    <pubDate>Sun, 20 Dec 2026 10:30:00 +0000</pubDate>
+    <title>AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out</title>
+    <link>https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/</link>
+    <guid>https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/</guid>
+    <pubDate>Mon, 21 Dec 2026 14:52:36 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
+    <description>Amazon and Instinct teamed up on agentic commerce-- but Amazon&apos;s deal keeps Alexa in the loop.</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots</title>
+    <link>https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</link>
+    <guid>https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</guid>
+    <pubDate>Mon, 21 Dec 2026 14:34:10 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
+    <description>Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it&apos;s not as simple as it sounds.</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Introducing OpenAI Voyager</title>
+    <link>https://openai.com/index/voyager</link>
+    <guid>https://openai.com/index/voyager</guid>
+    <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">OpenAI Blog</source>
+    <description>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Instinct is the first AI agent given access to Amazon listings</title>
+    <link>https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration</link>
+    <guid>https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration</guid>
+    <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>The Download: AI’s hidden methane problem and our hunt for young innovators</title>
+    <link>https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/</link>
+    <guid>https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/</guid>
+    <pubDate>Mon, 21 Dec 2026 13:10:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">MIT Tech Review</source>
+    <description>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the...</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer</title>
+    <link>https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</link>
+    <guid>https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</guid>
+    <pubDate>Mon, 21 Dec 2026 12:29:54 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests</title>
+    <link>https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html</link>
+    <guid>https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html</guid>
+    <pubDate>Mon, 21 Dec 2026 12:21:36 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>Meta Spies on Muse Conversations</title>
+    <link>https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</link>
+    <guid>https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</guid>
+    <pubDate>Mon, 21 Dec 2026 12:02:10 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Schneier on Security</source>
+    <description>Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “interests“: We are introducing Interests, an optional...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers</title>
+    <link>https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/</link>
+    <guid>https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/</guid>
+    <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Wired AI</source>
-    <description>OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.</description>
+    <description>From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.</description>
     <category>AI</category>
   </item>
   <item>
-    <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
-    <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
-    <guid>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</guid>
-    <pubDate>Sat, 19 Dec 2026 20:43:28 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
-    <description>An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
-    <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
-    <guid>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</guid>
-    <pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
-    <description>Anthropic said, &quot;We expect this approach to be unpopular.&quot;</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>These are our favorite on-sale gifts you can still grab ahead of Christmas</title>
-    <link>https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026</link>
-    <guid>https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026</guid>
-    <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+    <title>When we look at AI all we see is ourselves</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know</link>
+    <guid>https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know</guid>
+    <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our...</description>
+    <description>Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman...</description>
     <category>Tech Industry</category>
   </item>
   <item>
-    <title>The Verge’s 2026 holiday gift guide for kids</title>
-    <link>https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026</link>
-    <guid>https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026</guid>
-    <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
+    <title>We’re getting a Halo movie and Warcraft TV series</title>
+    <link>https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series</link>
+    <guid>https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series</guid>
+    <pubDate>Mon, 21 Dec 2026 11:53:59 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding...</description>
+    <description>Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft&apos;s Xbox division and Skydance. Not...</description>
     <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>The year AI got better, and the backlash got worse</title>
-    <link>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</link>
-    <guid>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</guid>
-    <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>Of course AI can’t make GTA VI</title>
-    <link>https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</link>
-    <guid>https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</guid>
-    <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>It sure looks like LG tried to cheat on TV benchmarks earlier this year</title>
-    <link>https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware</link>
-    <guid>https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware</guid>
-    <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>Celebrities Aren’t the Worst Part of the Border Control Data Exposures</title>
-    <link>https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/</link>
-    <guid>https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/</guid>
-    <pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Wired AI</source>
-    <description>Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>The ‘Dune’ Universe Hates AI Weapons. We All Should</title>
-    <link>https://www.wired.com/story/dune-ai-weapons-warfare/</link>
-    <guid>https://www.wired.com/story/dune-ai-weapons-warfare/</guid>
-    <pubDate>Sat, 19 Dec 2026 11:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Wired AI</source>
-    <description>Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.</description>
-    <category>AI</category>
   </item>
 </channel>
 </rss>
