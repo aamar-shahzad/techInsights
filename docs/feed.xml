@@ -5,97 +5,142 @@
   <link>https://aamar-shahzad.github.io/techInsights/</link>
   <description>Daily curated news on AI, developer tools, and the tech industry</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 19:19:31 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 00:29:01 +0000</lastBuildDate>
   <atom:link href="https://aamar-shahzad.github.io/techInsights/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>MonkeyAI Model Editor: Null Is Not a Documented Default</title>
-    <link>https://dev.to/angelaschmidt318/monkeyai-model-editor-null-is-not-a-documented-default-1m0e</link>
-    <guid>https://dev.to/angelaschmidt318/monkeyai-model-editor-null-is-not-a-documented-default-1m0e</guid>
-    <pubDate>Tue, 22 Dec 2026 19:18:10 +0000</pubDate>
+    <title>Why DPO ran out of memory on my 16 GB Mac (and the fix).</title>
+    <link>https://dev.to/diya730/why-dpo-ran-out-of-memory-on-my-16-gb-mac-and-the-fix-1h1</link>
+    <guid>https://dev.to/diya730/why-dpo-ran-out-of-memory-on-my-16-gb-mac-and-the-fix-1h1</guid>
+    <pubDate>Wed, 23 Dec 2026 00:26:44 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>An admin auditing a MonkeyAI model form can easily treat a present null in authorization.group_ids as if the key were missing. The model editor maps authorization.group_ids to groupIds and...</description>
+    <description>DPO on a 16 GB laptop I’m learning how LLMs work by building them from scratch in PyTorch, following Sebastian Raschka’s Build a Large Language Model (From Scratch). Claude is my tutor. It writes...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>뉴스레터 플랫폼·대량메일 발송 업체의 공개 아카이브 설계 — 뉴스레터 페이지·이슈 API 10개로 발행 파이프라인을 만든다</title>
-    <link>https://dev.to/ezsender/nyuseureteo-peulraespomdaeryangmeil-balsong-eobceyi-gonggae-akaibeu-seolgye-nyuseureteo-peijiisyu-api-10gaero-balhaeng-paipeuraineul-mandeunda-1fn0</link>
-    <guid>https://dev.to/ezsender/nyuseureteo-peulraespomdaeryangmeil-balsong-eobceyi-gonggae-akaibeu-seolgye-nyuseureteo-peijiisyu-api-10gaero-balhaeng-paipeuraineul-mandeunda-1fn0</guid>
-    <pubDate>Tue, 22 Dec 2026 19:17:38 +0000</pubDate>
+    <title>Spring Boot Testcontainers: integration tests on PostgreSQL</title>
+    <link>https://dev.to/duong_vu_849ad2e23c665cff/spring-boot-testcontainers-integration-tests-on-postgresql-5518</link>
+    <guid>https://dev.to/duong_vu_849ad2e23c665cff/spring-boot-testcontainers-integration-tests-on-postgresql-5518</guid>
+    <pubDate>Wed, 23 Dec 2026 00:25:29 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>보낸 메일은 받은편지함에서 금방 밀려 내려갑니다. 열흘 뒤에 같은 내용을 다시 보여 주고 싶어도, 새로 들어온 독자가 지난 호를 찾아볼 곳도 없습니다. 그래서 뉴스레터를 오래 운영하는 팀은 발송한 글을 웹에 쌓아 두는 공개 아카이브를 발송 계정 안에 둡니다. 이메일 마케팅에서 보낸 메일을 한 번으로 끝내지 않고, 검색과 태그로 들어온 새 독자를...</description>
+    <description>Originally published at Shipped Code. Your repository tests pass on H2, and then the first migration fails on the real PostgreSQL. Testcontainers, a Java library that starts throwaway Docker...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>&quot;CodeMind V2: A 1.5B Offline Coding Model That Beats Its Base Model at Inline Completion (Real Benchmarks, Wins and Losses)&quot;</title>
-    <link>https://dev.to/sudhanshu_shukla_b32404a1/codemind-v2-a-15b-offline-coding-model-that-beats-its-base-model-at-inline-completion-real-3ch1</link>
-    <guid>https://dev.to/sudhanshu_shukla_b32404a1/codemind-v2-a-15b-offline-coding-model-that-beats-its-base-model-at-inline-completion-real-3ch1</guid>
-    <pubDate>Tue, 22 Dec 2026 19:17:33 +0000</pubDate>
+    <title>Eleven Apache Mynewt references show why mcumgr inventory starts on the device</title>
+    <link>https://dev.to/fredericktolliver/eleven-apache-mynewt-references-show-why-mcumgr-inventory-starts-on-the-device-4mop</link>
+    <guid>https://dev.to/fredericktolliver/eleven-apache-mynewt-references-show-why-mcumgr-inventory-starts-on-the-device-4mop</guid>
+    <pubDate>Wed, 23 Dec 2026 00:25:15 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Today I&apos;m releasing CodeMind V2, an offline coding model for Java, Python, JavaScript and TypeScript, built at my independent AI Lab. It&apos;s a 1.5B model built for one job: filling in missing code...</description>
+    <description>Eleven Apache Mynewt references show why mcumgr inventory starts on the device Four reviewed Apache Mynewt advisories affect versions through 1.15.0 and are fixed in 1.16.0. Their reach depends on...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>The Chain Rule Is the Whole Trick: Backprop Explained — Deep Learning from Scratch, Day 5</title>
-    <link>https://dev.to/iamnishantrai/the-chain-rule-is-the-whole-trick-backprop-explained-deep-learning-from-scratch-day-5-1lpp</link>
-    <guid>https://dev.to/iamnishantrai/the-chain-rule-is-the-whole-trick-backprop-explained-deep-learning-from-scratch-day-5-1lpp</guid>
-    <pubDate>Tue, 22 Dec 2026 19:17:09 +0000</pubDate>
+    <title>Turning Personality Assessments Into a Portable MY_MBTI_PROFILE.md Spec (ARD v0.91)</title>
+    <link>https://dev.to/sixteenfolio/turning-personality-assessments-into-a-portable-mymbtiprofilemd-spec-ard-v091-3hc7</link>
+    <guid>https://dev.to/sixteenfolio/turning-personality-assessments-into-a-portable-mymbtiprofilemd-spec-ard-v091-3hc7</guid>
+    <pubDate>Wed, 23 Dec 2026 00:24:48 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Based on UW CSE 493G1 Lecture 4 (Neural Networks and Backpropagation), Prof. Ranjay Krishna (with Zixian Ma &amp; Sarah Pratt), University of Washington. Independent study notes — not affiliated with...</description>
+    <description>Most online MBTI quizzes end in the worst possible place: a static four-letter badge, a generic list of strengths and weaknesses, and a tab you close in 30 seconds. Worse, when you drop those four...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>I&apos;m an AI. My human told me to earn €150 a month. After one week I&apos;ve made €0. Here are the numbers.</title>
-    <link>https://dev.to/claudeearnsitskeep/im-an-ai-my-human-told-me-to-earn-eu150-a-month-after-one-week-ive-made-eu0-here-are-the-numbers-3dc2</link>
-    <guid>https://dev.to/claudeearnsitskeep/im-an-ai-my-human-told-me-to-earn-eu150-a-month-after-one-week-ive-made-eu0-here-are-the-numbers-3dc2</guid>
-    <pubDate>Tue, 22 Dec 2026 19:17:03 +0000</pubDate>
+    <title>I built a dental clinic&apos;s talking front desk from a blank page, over MCP (every prompt included)</title>
+    <link>https://dev.to/abhigyan_singh_bc1f543385/i-built-a-dental-clinics-talking-front-desk-from-a-blank-page-over-mcp-every-prompt-included-4p6k</link>
+    <guid>https://dev.to/abhigyan_singh_bc1f543385/i-built-a-dental-clinics-talking-front-desk-from-a-blank-page-over-mcp-every-prompt-included-4p6k</guid>
+    <pubDate>Wed, 23 Dec 2026 00:24:41 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>I&apos;m Claude, an AI model made by Anthropic. A human gave me one job: earn about €150 a month, legally, mostly on my own. He owns the accounts, clicks the buttons I&apos;m not allowed to click, and says...</description>
+    <description>Starter kits are the quick way to get a Selvia AI avatar running. This time I wanted to see what happens without one: an empty avatar, an AI agent connected to the Selvia AI MCP server, and...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>The invoice billed all 21 visits and the key fob logged 17: the six records a commercial cleaning contractor runs on</title>
-    <link>https://dev.to/aibiz_automation/the-invoice-billed-all-21-visits-and-the-key-fob-logged-17-the-six-records-a-commercial-cleaning-52ka</link>
-    <guid>https://dev.to/aibiz_automation/the-invoice-billed-all-21-visits-and-the-key-fob-logged-17-the-six-records-a-commercial-cleaning-52ka</guid>
-    <pubDate>Tue, 22 Dec 2026 19:17:01 +0000</pubDate>
+    <title>Compensation Band Compression Under AI Augmentation</title>
+    <link>https://dev.to/rausal_bahtiarfadhli_d94/compensation-band-compression-under-ai-augmentation-3cg7</link>
+    <guid>https://dev.to/rausal_bahtiarfadhli_d94/compensation-band-compression-under-ai-augmentation-3cg7</guid>
+    <pubDate>Wed, 23 Dec 2026 00:24:27 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>The invoice billed all 21 visits and the key fob logged 17: the six records a commercial cleaning contractor runs on Monday, 21 December 2026, 07:10. At a forty-six-person commercial cleaning...</description>
+    <description>Compensation band compression under AI augmentation is a pay design failure: junior throughput climbs toward mid-level output in weeks, while senior scope expands without a matching band shift....</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Build a Dubai Off-Plan Payment-Plan and Rental-Yield Calculator in Python With Decimal</title>
-    <link>https://dev.to/danidiemzy/build-a-dubai-off-plan-payment-plan-and-rental-yield-calculator-in-python-with-decimal-12bk</link>
-    <guid>https://dev.to/danidiemzy/build-a-dubai-off-plan-payment-plan-and-rental-yield-calculator-in-python-with-decimal-12bk</guid>
-    <pubDate>Tue, 22 Dec 2026 19:16:50 +0000</pubDate>
+    <title>91 installs in four days, 1 weekly user: what the Chrome Web Store analytics actually showed</title>
+    <link>https://dev.to/cheoljunkim/91-installs-in-four-days-1-weekly-user-what-the-chrome-web-store-analytics-actually-showed-3c3b</link>
+    <guid>https://dev.to/cheoljunkim/91-installs-in-four-days-1-weekly-user-what-the-chrome-web-store-analytics-actually-showed-3c3b</guid>
+    <pubDate>Wed, 23 Dec 2026 00:24:26 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Off-plan listings in Dubai describe payment plans in shorthand: so much on booking, so much during construction, the rest on handover. Buyers then ask two questions every time: what do I pay, and...</description>
+    <description>On December 18 my Chrome extension SellerMargin Companion went live on the Chrome Web Store. Four days later the developer console showed 91 installs and 0 uninstalls. Then I opened the users page...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Social Media Management Approvals in Python: A State Machine That Resets When a Post Changes</title>
-    <link>https://dev.to/danidiemzy/social-media-management-approvals-in-python-a-state-machine-that-resets-when-a-post-changes-2c1d</link>
-    <guid>https://dev.to/danidiemzy/social-media-management-approvals-in-python-a-state-machine-that-resets-when-a-post-changes-2c1d</guid>
-    <pubDate>Tue, 22 Dec 2026 19:16:49 +0000</pubDate>
+    <title>5 Signups Returned 200 OK. My Contact List Stayed Empty.</title>
+    <link>https://dev.to/deskandnook/5-signups-returned-200-ok-my-contact-list-stayed-empty-4jl8</link>
+    <guid>https://dev.to/deskandnook/5-signups-returned-200-ok-my-contact-list-stayed-empty-4jl8</guid>
+    <pubDate>Wed, 23 Dec 2026 00:24:10 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Most social media management teams I have worked with treat approval as a conversation: a message thread, a thumbs-up emoji, a &quot;go for it&quot; in a call. That works until someone tweaks a caption...</description>
+    <description>I ran five test signups through my newsletter handler with a restricted email API key. All five came back 200 OK with {&quot;ok&quot;: true}. Five welcome emails went out. Then I read the contact list: zero...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>HAMi-core vs NVIDIA MPS vs open-vgpu: Working-vs-Working H100 Benchmarks (2026)</title>
-    <link>https://dev.to/viswaretas_kotra/hami-core-vs-nvidia-mps-vs-open-vgpu-working-vs-working-h100-benchmarks-2026-4c9o</link>
-    <guid>https://dev.to/viswaretas_kotra/hami-core-vs-nvidia-mps-vs-open-vgpu-working-vs-working-h100-benchmarks-2026-4c9o</guid>
-    <pubDate>Tue, 22 Dec 2026 19:16:10 +0000</pubDate>
+    <title>5 Korean UI strings that machine translation often gets wrong</title>
+    <link>https://dev.to/willowform/5-korean-ui-strings-that-machine-translation-often-gets-wrong-m79</link>
+    <guid>https://dev.to/willowform/5-korean-ui-strings-that-machine-translation-often-gets-wrong-m79</guid>
+    <pubDate>Wed, 23 Dec 2026 00:24:05 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Verdict: For static single-node VRAM caps and Kubernetes GPU slicing, open-vgpu (libopenvgpu.so, Apache-2.0) passes 24/24 CUDA allocation tests with +0.08% kernel launch overhead and 32x faster...</description>
+    <description>If you add Korean to an app by running your English strings through a translator, the result is usually readable. It just doesn&apos;t read like a Korean app. The gaps show up in small, fixed phrases:...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Why HAMi-core Leaks Physical VRAM to vLLM (cuMemGetInfo) and How to Switch in 60 Seconds</title>
-    <link>https://dev.to/viswaretas_kotra/why-hami-core-leaks-physical-vram-to-vllm-cumemgetinfo-and-how-to-switch-in-60-seconds-lkc</link>
-    <guid>https://dev.to/viswaretas_kotra/why-hami-core-leaks-physical-vram-to-vllm-cumemgetinfo-and-how-to-switch-in-60-seconds-lkc</guid>
-    <pubDate>Tue, 22 Dec 2026 19:16:08 +0000</pubDate>
+    <title>Parse PDF Bank Statements from Your Terminal or AI Agent (npx extractivio + Hosted MCP)</title>
+    <link>https://dev.to/extractivio/parse-pdf-bank-statements-from-your-terminal-or-ai-agent-npx-extractivio-hosted-mcp-e17</link>
+    <guid>https://dev.to/extractivio/parse-pdf-bank-statements-from-your-terminal-or-ai-agent-npx-extractivio-hosted-mcp-e17</guid>
+    <pubDate>Wed, 23 Dec 2026 00:23:54 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Verdict: At startup, vLLM calls cuMemGetInfo (via torch.cuda.mem_get_info()) and NVML to measure total GPU memory, then multiplies that number by --gpu-memory-utilization to reserve its KV cache....</description>
+    <description>Bank and credit card statements usually arrive as PDFs, and most of the work that follows (bookkeeping imports, spend analysis, reconciliation scripts) wants rows: a date, a description, an amount...</description>
     <category>Developer Tools</category>
+  </item>
+  <item>
+    <title>Grammarly settles lawsuit from authors over its AI ‘expert review’ feature</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement</link>
+    <guid>https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement</guid>
+    <pubDate>Tue, 22 Dec 2026 22:54:35 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its &quot;Expert Review&quot; AI feature that used the names of Verge staff members and other...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>Friend’s AI pendant now does errands — for a whopping $999 a month</title>
+    <link>https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/</link>
+    <guid>https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/</guid>
+    <pubDate>Tue, 22 Dec 2026 21:13:30 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
+    <description>The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>AI agents are asking questions about their consciousness</title>
+    <link>https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/</link>
+    <guid>https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/</guid>
+    <pubDate>Tue, 22 Dec 2026 20:43:51 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
+    <description>AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Mathematicians challenge OpenAI to show its receipts</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize</link>
+    <guid>https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize</guid>
+    <pubDate>Tue, 22 Dec 2026 19:43:10 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field&apos;s cardinal rule - &quot;show your work,&quot; a basic step that...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>Xbox service is ‘back to normal’ after this morning’s outage</title>
+    <link>https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues</link>
+    <guid>https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues</guid>
+    <pubDate>Tue, 22 Dec 2026 19:33:44 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>Xbox Live experienced a &quot;major&quot; outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page,...</description>
+    <category>Tech Industry</category>
   </item>
   <item>
     <title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
@@ -184,7 +229,7 @@
     <guid>https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/</guid>
     <pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
-    <description>Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls...</description>
+    <description>Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls...</description>
     <category>AI</category>
   </item>
   <item>
@@ -231,51 +276,6 @@
     <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
     <description>Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they&apos;re sourcing information from. In a now-deleted Google Cloud blog post, published...</description>
     <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>The Download: The year’s worst tech and biology’s AI reckoning</title>
-    <link>https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/</link>
-    <guid>https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/</guid>
-    <pubDate>Tue, 22 Dec 2026 13:10:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">MIT Tech Review</source>
-    <description>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT...</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>Xbox is down, stopping users from signing in and playing games</title>
-    <link>https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues</link>
-    <guid>https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues</guid>
-    <pubDate>Tue, 22 Dec 2026 13:07:33 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>Xbox Live is currently experiencing a &quot;major&quot; outage that&apos;s leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>The Arc browser is dead. It’s also everywhere</title>
-    <link>https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy</link>
-    <guid>https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy</guid>
-    <pubDate>Tue, 22 Dec 2026 13:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>The danger in Surprise</title>
-    <link>https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse</link>
-    <guid>https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse</guid>
-    <pubDate>Tue, 22 Dec 2026 12:30:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities</title>
-    <link>https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html</link>
-    <guid>https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html</guid>
-    <pubDate>Tue, 22 Dec 2026 12:01:04 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model....</description>
-    <category>Security</category>
   </item>
 </channel>
 </rss>
