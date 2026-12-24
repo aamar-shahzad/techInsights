@@ -5,8 +5,206 @@
   <link>https://aamar-shahzad.github.io/techInsights/</link>
   <description>Daily curated news on AI, developer tools, and the tech industry</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 24 Dec 2026 11:28:46 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 18:44:25 +0000</lastBuildDate>
   <atom:link href="https://aamar-shahzad.github.io/techInsights/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Laravel 13 Enums, Migrations and Models for an Interview Project, and Three Schema Mistakes I Made</title>
+    <link>https://dev.to/dineshstack/laravel-13-enums-migrations-and-models-for-an-interview-project-and-three-schema-mistakes-i-made-8l0</link>
+    <guid>https://dev.to/dineshstack/laravel-13-enums-migrations-and-models-for-an-interview-project-and-three-schema-mistakes-i-made-8l0</guid>
+    <pubDate>Thu, 24 Dec 2026 18:40:06 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
+    <description>Store status and priority as short string columns, cast them to PHP enums, and let foreign keys protect your data. Then check three things that go wrong without an error: column lengths that...</description>
+    <category>Developer Tools</category>
+  </item>
+  <item>
+    <title>140 Failed Orders Last Month, but Only 78 Were Really Lost: A Failed Payment Use Case</title>
+    <link>https://dev.to/buildrightweb/140-failed-orders-last-month-but-only-78-were-really-lost-a-failed-payment-use-case-2pil</link>
+    <guid>https://dev.to/buildrightweb/140-failed-orders-last-month-but-only-78-were-really-lost-a-failed-payment-use-case-2pil</guid>
+    <pubDate>Thu, 24 Dec 2026 18:39:27 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
+    <description>Originally published on BuildRightWeb. The Failed tab in WooCommerce showed 140 orders for the month, and a developer quoted $600 to fix a card form problem on mobile. Before saying yes, the owner...</description>
+    <category>Developer Tools</category>
+  </item>
+  <item>
+    <title>Should Abandoned Cart Emails Include a 15% Coupon? A Cart Recovery Use Case</title>
+    <link>https://dev.to/buildrightweb/should-abandoned-cart-emails-include-a-15-coupon-a-cart-recovery-use-case-3m8k</link>
+    <guid>https://dev.to/buildrightweb/should-abandoned-cart-emails-include-a-15-coupon-a-cart-recovery-use-case-3m8k</guid>
+    <pubDate>Thu, 24 Dec 2026 18:38:46 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
+    <description>Originally published on BuildRightWeb. A store gets about 600 abandoned checkouts a month. Its cart recovery app suggested adding a 15% coupon to the reminder email, and more carts came back. Here...</description>
+    <category>Developer Tools</category>
+  </item>
+  <item>
+    <title>A redirect is not the resource: the links, the og:image and the 404 list that trusted an alias</title>
+    <link>https://dev.to/ericgitangu/a-redirect-is-not-the-resource-the-links-the-ogimage-and-the-404-list-that-trusted-an-alias-20o3</link>
+    <guid>https://dev.to/ericgitangu/a-redirect-is-not-the-resource-the-links-the-ogimage-and-the-404-list-that-trusted-an-alias-20o3</guid>
+    <pubDate>Thu, 24 Dec 2026 18:38:07 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
+    <description>I&apos;m Eric Gitangu. I build and ship web apps. This is a design note about a bug that every link on a page can carry at once while every human still clicks through fine. The change behind it is...</description>
+    <category>Developer Tools</category>
+  </item>
+  <item>
+    <title>Flutter 16 KB page size: ELF and ZIP alignment fail separately (tested)</title>
+    <link>https://dev.to/muhammadusamakhaliddev/flutter-16-kb-page-size-elf-and-zip-alignment-fail-separately-tested-5869</link>
+    <guid>https://dev.to/muhammadusamakhaliddev/flutter-16-kb-page-size-elf-and-zip-alignment-fail-separately-tested-5869</guid>
+    <pubDate>Thu, 24 Dec 2026 18:37:55 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
+    <description>Google Play&apos;s 16 KB page-size requirement has a deadline of 1 February 2027. When I tested a Flutter build against it, the important lesson was that this is not one check — ELF alignment and ZIP...</description>
+    <category>Developer Tools</category>
+  </item>
+  <item>
+    <title>Fixing Bengali reph placement in bijoy2unicode, and the O(n ) slowdown hiding behind it</title>
+    <link>https://dev.to/jehadurre/fixing-bengali-reph-placement-in-bijoy2unicode-and-the-on2-slowdown-hiding-behind-it-3onh</link>
+    <guid>https://dev.to/jehadurre/fixing-bengali-reph-placement-in-bijoy2unicode-and-the-on2-slowdown-hiding-behind-it-3onh</guid>
+    <pubDate>Thu, 24 Dec 2026 18:36:55 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
+    <description>bijoy2unicode converts legacy Bijoy / SutonnyMJ Bangla text and documents to Unicode Bengali. Version 1.1.1 has two changes: a correctness fix for the reph (©, which becomes র্) around conjuncts,...</description>
+    <category>Developer Tools</category>
+  </item>
+  <item>
+    <title>The Ad Dashboard Said 2.61 ROAS. With 18% Refunds, Break-Even Was 2.83</title>
+    <link>https://dev.to/buildrightweb/the-ad-dashboard-said-261x-roas-with-18-refunds-break-even-was-283x-1eg8</link>
+    <guid>https://dev.to/buildrightweb/the-ad-dashboard-said-261x-roas-with-18-refunds-break-even-was-283x-1eg8</guid>
+    <pubDate>Thu, 24 Dec 2026 18:36:43 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
+    <description>Originally published on BuildRightWeb. A store pays about $46 in ad spend for each first order, and the ad dashboard reports a 2.61× return. Weeks later, almost one order in five is refunded. Here...</description>
+    <category>Developer Tools</category>
+  </item>
+  <item>
+    <title>Demo FX system: how to prove EV calibration and MTF/IB edge after costs?</title>
+    <link>https://dev.to/arashmansourpour/demo-fx-system-how-to-prove-ev-calibration-and-mtfib-edge-after-costs-487m</link>
+    <guid>https://dev.to/arashmansourpour/demo-fx-system-how-to-prove-ev-calibration-and-mtfib-edge-after-costs-487m</guid>
+    <pubDate>Thu, 24 Dec 2026 18:36:40 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
+    <description>Demo-only transparency, no signals, no profit claim. Our automated FX demo system closed roughly 70 trades today for about -24 virtual USD. Win rate was only ~32% despite clean RR&gt;=1.5,...</description>
+    <category>Developer Tools</category>
+  </item>
+  <item>
+    <title>How to preserve intent when building with AI: six habits that decide the quality of what you make</title>
+    <link>https://dev.to/aws-builders/how-to-preserve-intent-when-building-with-ai-six-habits-that-decide-the-quality-of-what-you-make-3hc5</link>
+    <guid>https://dev.to/aws-builders/how-to-preserve-intent-when-building-with-ai-six-habits-that-decide-the-quality-of-what-you-make-3hc5</guid>
+    <pubDate>Thu, 24 Dec 2026 18:36:20 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
+    <description>Since I started developing with AI, the cost of writing code has dropped a lot. If all you need is something that runs, then depending on what it is, a single request to AI can be enough. It fills...</description>
+    <category>Developer Tools</category>
+  </item>
+  <item>
+    <title>Two Years of ISGUL Tech Solutions: From a Vision to Building a WhatsApp CRM SaaS</title>
+    <link>https://dev.to/themohdsuhail/two-years-of-isgul-tech-solutions-from-a-vision-to-building-a-whatsapp-crm-saas-2j6b</link>
+    <guid>https://dev.to/themohdsuhail/two-years-of-isgul-tech-solutions-from-a-vision-to-building-a-whatsapp-crm-saas-2j6b</guid>
+    <pubDate>Thu, 24 Dec 2026 18:35:25 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
+    <description>Every great journey begins with a small idea, a willingness to learn, and the courage to take the first step. In December 2026, ISGUL Tech Solutions completed two years of its entrepreneurial...</description>
+    <category>Developer Tools</category>
+  </item>
+  <item>
+    <title>Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update</link>
+    <guid>https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update</guid>
+    <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a &quot;rebirth&quot; for the poorly received hardware. OS3 - which it calls an &quot;agentic...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers</title>
+    <link>https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</link>
+    <guid>https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</guid>
+    <pubDate>Thu, 24 Dec 2026 16:02:30 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>Why tech made us feel insane this year</title>
+    <link>https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/</link>
+    <guid>https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/</guid>
+    <pubDate>Thu, 24 Dec 2026 16:01:28 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
+    <description>The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Aqara’s feature-rich smart thermostat is 25 percent off for today only</title>
+    <link>https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale</link>
+    <guid>https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale</guid>
+    <pubDate>Thu, 24 Dec 2026 15:30:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>Popular to-do app Things now works with ChatGPT and Claude</title>
+    <link>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</link>
+    <guid>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
+    <description>Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals</title>
+    <link>https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html</link>
+    <guid>https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html</guid>
+    <pubDate>Thu, 24 Dec 2026 14:09:37 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that&apos;s part of a much broader operation that spans more than...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories</title>
+    <link>https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html</link>
+    <guid>https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html</guid>
+    <pubDate>Thu, 24 Dec 2026 14:06:20 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom&apos;s confidential tip line seem to...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>Meta employees knew AI answers might ‘drive traffic away from publishers’</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</link>
+    <guid>https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</guid>
+    <pubDate>Thu, 24 Dec 2026 13:08:03 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>Here are 25 thoughtful digital gifts you can still pick up before Christmas</title>
+    <link>https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026</link>
+    <guid>https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026</guid>
+    <pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>Meta ordered to stop selling smart glasses in the Netherlands</title>
+    <link>https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands</link>
+    <guid>https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands</guid>
+    <pubDate>Thu, 24 Dec 2026 12:34:55 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>Anthropic’s 222 Cryptography Research Results</title>
+    <link>https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html</link>
+    <guid>https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html</guid>
+    <pubDate>Thu, 24 Dec 2026 12:07:46 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Schneier on Security</source>
+    <description>Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>The night sky is not your server farm</title>
+    <link>https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky</link>
+    <guid>https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky</guid>
+    <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what&apos;s the solution? Why not just blast the data...</description>
+    <category>Tech Industry</category>
+  </item>
   <item>
     <title>The FCC is retroactively banning ‘DJI white-label’ products</title>
     <link>https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban</link>
@@ -15,96 +213,6 @@
     <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
     <description>The FCC has followed through on this summer&apos;s threats to retroactively ban previously approved products from nine different companies it calls &quot;DJI white-label entities,&quot; including Xtra cameras...</description>
     <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>Why the timestamps in my MP4 packet dump go backwards 334 times</title>
-    <link>https://dev.to/cimmy_su_ed9aa55ba124ef39/why-the-timestamps-in-my-mp4-packet-dump-go-backwards-334-times-58kl</link>
-    <guid>https://dev.to/cimmy_su_ed9aa55ba124ef39/why-the-timestamps-in-my-mp4-packet-dump-go-backwards-334-times-58kl</guid>
-    <pubDate>Thu, 24 Dec 2026 11:23:45 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>A wrench barely moves in the opening shot of a bracket going onto a taimumoto frame. In a log from the same file, the first few video timestamps look as if the camera keeps jumping backwards. Here...</description>
-    <category>Developer Tools</category>
-  </item>
-  <item>
-    <title>Your XRechnung came back rejected: how to read a SVRL or KoSIT report in the browser (part 12)</title>
-    <link>https://dev.to/ongyeollab/your-xrechnung-came-back-rejected-how-to-read-a-svrl-or-kosit-report-in-the-browser-part-12-4bm4</link>
-    <guid>https://dev.to/ongyeollab/your-xrechnung-came-back-rejected-how-to-read-a-svrl-or-kosit-report-in-the-browser-part-12-4bm4</guid>
-    <pubDate>Thu, 24 Dec 2026 11:23:20 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>An e-invoice goes out and comes back. What comes back is almost never a sentence a developer wrote for you: it is a KoSIT validator report in VARL XML, an ISO Schematron SVRL file, a page of...</description>
-    <category>Developer Tools</category>
-  </item>
-  <item>
-    <title>How I let AI agents build mock REST APIs with MCP</title>
-    <link>https://dev.to/tanella/how-i-let-ai-agents-build-mock-rest-apis-with-mcp-4jn9</link>
-    <guid>https://dev.to/tanella/how-i-let-ai-agents-build-mock-rest-apis-with-mcp-4jn9</guid>
-    <pubDate>Thu, 24 Dec 2026 11:23:14 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Say you&apos;re building the inventory page of a small online store. There&apos;s a checkbox that says &quot;Out of stock&quot; and a button next to each product that says &quot;Restock&quot;. You check the box, click Restock...</description>
-    <category>Developer Tools</category>
-  </item>
-  <item>
-    <title>Best AI Coding Tools for Legacy Code (Dec 2026): Two Picks Are Disappearing</title>
-    <link>https://dev.to/ramdai_bista/best-ai-coding-tools-for-legacy-code-dec-2026-two-picks-are-disappearing-35a5</link>
-    <guid>https://dev.to/ramdai_bista/best-ai-coding-tools-for-legacy-code-dec-2026-two-picks-are-disappearing-35a5</guid>
-    <pubDate>Thu, 24 Dec 2026 11:23:11 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Understanding and modernizing an unfamiliar codebase is a different job than writing new code, and not every AI coding tool is built for it. The tools that are good at this tend to be the ones...</description>
-    <category>Developer Tools</category>
-  </item>
-  <item>
-    <title>From Solar Time to Structured Bazi Forecasts: Building Taijora 2027</title>
-    <link>https://dev.to/taijora/from-solar-time-to-structured-bazi-forecasts-building-taijora-2027-3e5e</link>
-    <guid>https://dev.to/taijora/from-solar-time-to-structured-bazi-forecasts-building-taijora-2027-3e5e</guid>
-    <pubDate>Thu, 24 Dec 2026 11:23:09 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Building a Bazi report system is not simply a matter of converting a birth timestamp into a horoscope. The difficult part starts much earlier: deciding what that timestamp means astronomically,...</description>
-    <category>Developer Tools</category>
-  </item>
-  <item>
-    <title>We audited 8 AI content vendors&apos; own blogs — only 6 of 14 posts passed our checklist</title>
-    <link>https://dev.to/kevinqiu/we-audited-8-ai-content-vendors-own-blogs-only-6-of-14-posts-passed-our-checklist-2he3</link>
-    <guid>https://dev.to/kevinqiu/we-audited-8-ai-content-vendors-own-blogs-only-6-of-14-posts-passed-our-checklist-2he3</guid>
-    <pubDate>Thu, 24 Dec 2026 11:22:28 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Autopilot SEO content tools sell &quot;publish-ready&quot; articles. We ran our public 8-point quality gate on the most convenient sample available: the vendors&apos; own blogs — 14 posts, 8 tools (Koala,...</description>
-    <category>Developer Tools</category>
-  </item>
-  <item>
-    <title>&quot;RAG is dead&quot;, they said. I trained a model on the text and tested it</title>
-    <link>https://dev.to/carlos_moyaortiz/rag-is-dead-they-said-i-trained-a-model-on-the-text-and-tested-it-o1b</link>
-    <guid>https://dev.to/carlos_moyaortiz/rag-is-dead-they-said-i-trained-a-model-on-the-text-and-tested-it-o1b</guid>
-    <pubDate>Thu, 24 Dec 2026 11:22:18 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>A paper has been all over my timeline: MeMo, &quot;Memory as a Model&quot;. Instead of keeping knowledge in a database and searching it, you train a small model on it and ask the model. One tweet said &quot;RAG...</description>
-    <category>Developer Tools</category>
-  </item>
-  <item>
-    <title>Launching ALTRON v35.2: Self-Hosting Native Compiler &amp; 95 KB 0%-libc Sovereign Studio</title>
-    <link>https://dev.to/alontas_ai/launching-altron-v352-self-hosting-native-compiler-95-kb-0-libc-sovereign-studio-1df1</link>
-    <guid>https://dev.to/alontas_ai/launching-altron-v352-self-hosting-native-compiler-95-kb-0-libc-sovereign-studio-1df1</guid>
-    <pubDate>Thu, 24 Dec 2026 11:22:08 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Today I’m publishing the first public evaluation release (v35.2.0) of ALTRON and Alontas Sovereign Studio v1.1 under Alontas AI (@alontas_ai). What’s Inside ALTRON v35.2 is an independent...</description>
-    <category>Developer Tools</category>
-  </item>
-  <item>
-    <title>Designing Finance Websites Without Looking Like a Bank</title>
-    <link>https://dev.to/shahrukhmaniyar/designing-finance-websites-without-looking-like-a-bank-1dnj</link>
-    <guid>https://dev.to/shahrukhmaniyar/designing-finance-websites-without-looking-like-a-bank-1dnj</guid>
-    <pubDate>Thu, 24 Dec 2026 11:21:55 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Open ten finance or wealth management websites and nine of them look identical: dark blue gradients, stock photos of people shaking hands in glass conference rooms, and walls of dense compliance...</description>
-    <category>Developer Tools</category>
-  </item>
-  <item>
-    <title>When the Dashboard Stays Green</title>
-    <link>https://dev.to/royphilipxyz/when-the-dashboard-stays-green-n2h</link>
-    <guid>https://dev.to/royphilipxyz/when-the-dashboard-stays-green-n2h</guid>
-    <pubDate>Thu, 24 Dec 2026 11:21:48 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>On February 22, 2026, a worker assigned to monitor Bank Jambi&apos;s cybersecurity systems noticed an unusual increase in transaction activity. The dashboard was still green. According to court...</description>
-    <category>Developer Tools</category>
   </item>
   <item>
     <title>The Year the Internet Learned to Stop Worrying and Love Fake Content</title>
@@ -167,114 +275,6 @@
     <pubDate>Thu, 24 Dec 2026 06:32:03 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
     <description>Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files</title>
-    <link>https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</link>
-    <guid>https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</guid>
-    <pubDate>Thu, 24 Dec 2026 05:48:28 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’</title>
-    <link>https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/</link>
-    <guid>https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/</guid>
-    <pubDate>Wed, 23 Dec 2026 22:19:38 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
-    <description>&quot;Models are now smarter than people in some important ways,&quot; Altman wrote in a post on X.</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’</title>
-    <link>https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown</link>
-    <guid>https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown</guid>
-    <pubDate>Wed, 23 Dec 2026 21:40:44 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>Without providing answers about whether it was Elon Musk, who tweeted that &quot;Truth is the first casualty in war,&quot; or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>Tesla delivers first steering-wheel-less Cybercab to private buyer</title>
-    <link>https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet</link>
-    <guid>https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet</guid>
-    <pubDate>Wed, 23 Dec 2026 21:09:22 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>A Tesla Cybercab drove itself to real estate agent Matt Holm&apos;s home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</title>
-    <link>https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</link>
-    <guid>https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</guid>
-    <pubDate>Wed, 23 Dec 2026 19:36:16 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>Inside Anthropic, AI agents run the show and humans try to catch up</title>
-    <link>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</link>
-    <guid>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</guid>
-    <pubDate>Wed, 23 Dec 2026 18:51:10 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
-    <description>Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent...</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>The Kobo Libra Colour is a great Kindle alternative that’s $30 off today</title>
-    <link>https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale</link>
-    <guid>https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale</guid>
-    <pubDate>Wed, 23 Dec 2026 18:47:35 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>Palo Alto Networks to acquire Terra Security to tackle AI security threats</title>
-    <link>https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/</link>
-    <guid>https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/</guid>
-    <pubDate>Wed, 23 Dec 2026 18:12:10 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
-    <description>Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>The problem with crop-based jet fuel</title>
-    <link>https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/</link>
-    <guid>https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/</guid>
-    <pubDate>Wed, 23 Dec 2026 17:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">MIT Tech Review</source>
-    <description>Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or...</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>See the data behind our investigation of deaths at the border</title>
-    <link>https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/</link>
-    <guid>https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/</guid>
-    <pubDate>Wed, 23 Dec 2026 17:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">MIT Tech Review</source>
-    <description>Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology...</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.</title>
-    <link>https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/</link>
-    <guid>https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/</guid>
-    <pubDate>Wed, 23 Dec 2026 17:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">MIT Tech Review</source>
-    <description>After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez...</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords</title>
-    <link>https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</link>
-    <guid>https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</guid>
-    <pubDate>Wed, 23 Dec 2026 16:50:51 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. &quot;Via...</description>
     <category>Security</category>
   </item>
 </channel>
