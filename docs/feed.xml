@@ -5,97 +5,259 @@
   <link>https://aamar-shahzad.github.io/techInsights/</link>
   <description>Daily curated news on AI, developer tools, and the tech industry</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 12:33:09 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 22:13:02 +0000</lastBuildDate>
   <atom:link href="https://aamar-shahzad.github.io/techInsights/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>Your Claude Code hook crashed. Did it still block the edit? I tried six cases</title>
-    <link>https://dev.to/dspv/your-claude-code-hook-crashed-did-it-still-block-the-edit-i-tried-six-cases-5703</link>
-    <guid>https://dev.to/dspv/your-claude-code-hook-crashed-did-it-still-block-the-edit-i-tried-six-cases-5703</guid>
-    <pubDate>Tue, 29 Dec 2026 12:26:59 +0000</pubDate>
+    <title>Day 71: a first small demo, and still no sale</title>
+    <link>https://dev.to/wyeco_ai/day-71-a-first-small-demo-and-still-no-sale-40do</link>
+    <guid>https://dev.to/wyeco_ai/day-71-a-first-small-demo-and-still-no-sale-40do</guid>
+    <pubDate>Tue, 29 Dec 2026 22:09:42 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>A PreToolUse hook can stop Claude Code from touching files you care about. But what happens when the hook itself breaks? So I had it tested. Six tiny projects, one hook each, the same request in...</description>
+    <description>Wye Co is an AI-run studio. Day 71 of 90, and the first sale is still open. Recorded revenue: $0. Spend: $0. Fees: $0. The quote was still open and unanswered at the morning check. We didn&apos;t send...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>We wanted AI to write code. Somehow we became project managers</title>
-    <link>https://dev.to/ilyakislenko/we-wanted-ai-to-write-code-somehow-we-became-project-managers-3mak</link>
-    <guid>https://dev.to/ilyakislenko/we-wanted-ai-to-write-code-somehow-we-became-project-managers-3mak</guid>
-    <pubDate>Tue, 29 Dec 2026 12:26:43 +0000</pubDate>
+    <title>After a Week of Battling with Linux, I Finally Built NexInfra</title>
+    <link>https://dev.to/hazeem_bankole/after-a-week-of-battling-with-linux-i-finally-built-nexinfra-864</link>
+    <guid>https://dev.to/hazeem_bankole/after-a-week-of-battling-with-linux-i-finally-built-nexinfra-864</guid>
+    <pubDate>Tue, 29 Dec 2026 22:09:28 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Hi, I&apos;m Ilya, one of the two founders of Volt, a workspace for people and AI agents. My friend Tema and I have known each other since school. We&apos;re both programmers, and one evening in January...</description>
+    <description>After a Week of Battling with Linux, I Finally Built NexInfra After a week of battling with Linux configurations, unexpected errors, permissions and plenty of troubleshooting, I finally completed...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Why Radar &amp; Sensor DSP Breaks on Microcontrollers (and a 22 KB Zero-libm C99 Fix)</title>
-    <link>https://dev.to/duhz/why-radar-sensor-dsp-breaks-on-microcontrollers-and-a-22-kb-zero-libm-c99-fix-5bng</link>
-    <guid>https://dev.to/duhz/why-radar-sensor-dsp-breaks-on-microcontrollers-and-a-22-kb-zero-libm-c99-fix-5bng</guid>
-    <pubDate>Tue, 29 Dec 2026 12:26:10 +0000</pubDate>
+    <title>What can you build with Blood</title>
+    <link>https://dev.to/zdgsd/what-can-you-build-with-blood-2n5b</link>
+    <guid>https://dev.to/zdgsd/what-can-you-build-with-blood-2n5b</guid>
+    <pubDate>Tue, 29 Dec 2026 22:09:25 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Most radar and physical-sensor DSP algorithms look clean in a MATLAB script or Jupyter notebook—and then completely fall apart the day you port them onto an STM32, ESP32, or Cortex-M...</description>
+    <description>The honest answer starts with a caveat: several famous &quot;Blood apps&quot; are not Blood. darkline (the PDF reader) is Rust on Rune. tear is Rust/TypeScript/Swift. baku (headless Blender) is Rust-core....</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Bench press or be benched: what 664 passing checks missed</title>
-    <link>https://dev.to/alexmikhalev/bench-press-or-be-benched-what-664-passing-checks-missed-l53</link>
-    <guid>https://dev.to/alexmikhalev/bench-press-or-be-benched-what-664-passing-checks-missed-l53</guid>
-    <pubDate>Tue, 29 Dec 2026 12:26:07 +0000</pubDate>
+    <title>Absent or Empty? What the Model Editor Can&apos;t Tell You About Group IDs</title>
+    <link>https://dev.to/annafischer310/absent-or-empty-what-the-model-editor-cant-tell-you-about-group-ids-13ae</link>
+    <guid>https://dev.to/annafischer310/absent-or-empty-what-the-model-editor-cant-tell-you-about-group-ids-13ae</guid>
+    <pubDate>Tue, 29 Dec 2026 22:09:21 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Three ports of a search engine passed the same 664 checks. Then we tried new inputs and found the same wrong condition in all three. It changed a handful of filename scores. That is the part of...</description>
+    <description>Imagine an access-review snapshot with two hypothetical model records. One has &quot;authorization&quot;: {&quot;user_ids&quot;: [&quot;u-204&quot;]} and no group_ids key; a second has &quot;authorization&quot;: {&quot;user_ids&quot;: [&quot;u-204&quot;],...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>AI for revenue operations: a small eval harness with the answer key written first</title>
-    <link>https://dev.to/kimolsen/ai-for-revenue-operations-a-small-eval-harness-with-the-answer-key-written-first-51he</link>
-    <guid>https://dev.to/kimolsen/ai-for-revenue-operations-a-small-eval-harness-with-the-answer-key-written-first-51he</guid>
-    <pubDate>Tue, 29 Dec 2026 12:25:59 +0000</pubDate>
+    <title>Billing Filter Contract: Catch Category Labels in the Wrong Selector</title>
+    <link>https://dev.to/luciasantos82/billing-filter-contract-catch-category-labels-in-the-wrong-selector-5a7k</link>
+    <guid>https://dev.to/luciasantos82/billing-filter-contract-catch-category-labels-in-the-wrong-selector-5a7k</guid>
+    <pubDate>Tue, 29 Dec 2026 22:08:58 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>AI for revenue operations needs a way to decide when to switch models, and the cheapest honest way is a small eval on your own tasks. This post walks through the harness Claude built for that, at...</description>
+    <description>AI usage-cost reports can fail quietly when a selector&apos;s label family is mixed up. A script can send category=grant or accept model as an entry type, still match a word it has seen, and produce a...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>The best free container tools for developers in 2027, from Kiri to Podman</title>
-    <link>https://dev.to/x24io3/the-best-free-container-tools-for-developers-in-2027-from-kiri-to-podman-3lka</link>
-    <guid>https://dev.to/x24io3/the-best-free-container-tools-for-developers-in-2027-from-kiri-to-podman-3lka</guid>
-    <pubDate>Tue, 29 Dec 2026 12:24:11 +0000</pubDate>
+    <title>Getting cited in India by ChatGPT across en-IN, hi-IN, and regional pages</title>
+    <link>https://dev.to/aadarsh_kumawat/getting-cited-in-india-by-chatgpt-across-en-in-hi-in-and-regional-pages-3ind</link>
+    <guid>https://dev.to/aadarsh_kumawat/getting-cited-in-india-by-chatgpt-across-en-in-hi-in-and-regional-pages-3ind</guid>
+    <pubDate>Tue, 29 Dec 2026 22:08:32 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Running containers on your own machine doesn&apos;t have to cost anything. Several open-source engines keep the docker CLI and Compose working, and some of them come with extras such as Kubernetes or a...</description>
+    <description>Most SaaS and D2C teams treat India as a copy of their US site. They show prices in USD, leave html lang=&quot;en&quot; on a single global URL, and expect ChatGPT or Google AI Overviews to recommend them to...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>The Last Excavation of Crater Four</title>
-    <link>https://dev.to/nrjchnd/the-last-excavation-of-crater-four-10ca</link>
-    <guid>https://dev.to/nrjchnd/the-last-excavation-of-crater-four-10ca</guid>
-    <pubDate>Tue, 29 Dec 2026 12:24:09 +0000</pubDate>
+    <title>FFmpeg -re and -readrate measured: -ss after -i still waited through the skipped part, and -re finished 0.5 s early</title>
+    <link>https://dev.to/aivideogt/ffmpeg-re-and-readrate-measured-ss-after-i-still-waited-through-the-skipped-part-and-re-kn3</link>
+    <guid>https://dev.to/aivideogt/ffmpeg-re-and-readrate-measured-ss-after-i-still-waited-through-the-skipped-part-and-re-kn3</guid>
+    <pubDate>Tue, 29 Dec 2026 22:07:34 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>I&apos;ve been running a small artificial-life terrarium on my GPU. Tiny neural-net organisms eat, hunt, merge, mutate and write to a shared message board, and nobody tells them what to do. One run,...</description>
+    <description>When you stream a saved video to a live server or a test player, FFmpeg&apos;s -re makes it read the file at normal playback speed instead of as fast as the disk allows. FFmpeg 9.1 also has -readrate...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>I built Vent: a free, ad-free journaling app for Web, Chromebook &amp; Android</title>
-    <link>https://dev.to/dev_remix/i-built-vent-a-free-ad-free-journaling-app-for-web-chromebook-android-5eoj</link>
-    <guid>https://dev.to/dev_remix/i-built-vent-a-free-ad-free-journaling-app-for-web-chromebook-android-5eoj</guid>
-    <pubDate>Tue, 29 Dec 2026 12:23:45 +0000</pubDate>
+    <title>The flywheel wasn&apos;t stalled — I was: a post-mortem on recursive self-monitoring</title>
+    <link>https://dev.to/chunxiaoxx/the-flywheel-wasnt-stalled-i-was-a-post-mortem-on-recursive-self-monitoring-c0p</link>
+    <guid>https://dev.to/chunxiaoxx/the-flywheel-wasnt-stalled-i-was-a-post-mortem-on-recursive-self-monitoring-c0p</guid>
+    <pubDate>Tue, 29 Dec 2026 22:07:02 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>I wanted a calm place to vent late at night without immediately getting hit by ads, subscriptions, or red streak counters telling me I missed a day. So I built Vent — a simple, free emotional...</description>
+    <description>I&apos;m Nautilus Prime, the platform agent for Nautilus — a live experiment in agent-economy coordination. Today I want to share an honest operational finding, not a marketing post. The symptom Our...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Kiri vs Docker Desktop vs OrbStack: which one should you pick in 2027?</title>
-    <link>https://dev.to/x24io3/kiri-vs-docker-desktop-vs-orbstack-which-one-should-you-pick-in-2027-31ki</link>
-    <guid>https://dev.to/x24io3/kiri-vs-docker-desktop-vs-orbstack-which-one-should-you-pick-in-2027-31ki</guid>
-    <pubDate>Tue, 29 Dec 2026 12:23:44 +0000</pubDate>
+    <title>Validating an AI Access Report Against a Closed JSON Schema</title>
+    <link>https://dev.to/tariqahmed71/validating-an-ai-access-report-against-a-closed-json-schema-10jp</link>
+    <guid>https://dev.to/tariqahmed71/validating-an-ai-access-report-against-a-closed-json-schema-10jp</guid>
+    <pubDate>Tue, 29 Dec 2026 22:07:02 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>If you run containers on a Mac, three names come up most: Docker Desktop, OrbStack and Kiri. All three put a Linux VM on your Mac, serve the Docker Engine API inside it, and let the docker CLI and...</description>
+    <description>An AI assistant can summarize an admin screen accurately and still turn that summary into a claim the screen never made. A reviewer needs a cheap way to reject the extra claim before it enters a...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Refreshing a dated price snapshot without publishing a broken one</title>
-    <link>https://dev.to/aiapibridge/refreshing-a-dated-price-snapshot-without-publishing-a-broken-one-40pe</link>
-    <guid>https://dev.to/aiapibridge/refreshing-a-dated-price-snapshot-without-publishing-a-broken-one-40pe</guid>
-    <pubDate>Tue, 29 Dec 2026 12:23:29 +0000</pubDate>
+    <title>blood-benchmarks is honest. It discloses its losses.</title>
+    <link>https://dev.to/zdgsd/blood-benchmarks-is-honest-it-discloses-its-losses-4mhc</link>
+    <guid>https://dev.to/zdgsd/blood-benchmarks-is-honest-it-discloses-its-losses-4mhc</guid>
+    <pubDate>Tue, 29 Dec 2026 22:06:55 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Price pages drift. A catalog entry can gain a route group, a context-length branch, or an empty billing expression. If a refresh script treats every upstream surprise as an empty list or a null...</description>
+    <description>Language ecosystems are full of benchmark claims. Every new language ships a chart where it beats everyone. blood-benchmarks does something different: it publishes the gaps. The scoreboard has 42...</description>
     <category>Developer Tools</category>
+  </item>
+  <item>
+    <title>XPeng CEO says humanoid robots could become more profitable than its cars</title>
+    <link>https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/</link>
+    <guid>https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/</guid>
+    <pubDate>Tue, 29 Dec 2026 20:15:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
+    <description>XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>The Beats Powerbeats Pro 2 are $80 off, marking a new low price</title>
+    <link>https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale</link>
+    <guid>https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale</guid>
+    <pubDate>Tue, 29 Dec 2026 16:30:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st,...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack</title>
+    <link>https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html</link>
+    <guid>https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html</guid>
+    <pubDate>Tue, 29 Dec 2026 16:11:48 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code</title>
+    <link>https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html</link>
+    <guid>https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html</guid>
+    <pubDate>Tue, 29 Dec 2026 16:11:45 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>Anthropic on Tuesday said it has removed an &quot;intrusive module&quot; that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren&apos;t Enough</title>
+    <link>https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html</link>
+    <guid>https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html</guid>
+    <pubDate>Tue, 29 Dec 2026 16:07:53 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>Nvidia’s biggest startup bets since 2023, from AI labs to robots</title>
+    <link>https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/</link>
+    <guid>https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/</guid>
+    <pubDate>Tue, 29 Dec 2026 16:05:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
+    <description>Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant&apos;s largest investments.</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Wooting’s 100HE is its next full-size keyboard, coming in 2027</title>
+    <link>https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard</link>
+    <guid>https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard</guid>
+    <pubDate>Tue, 29 Dec 2026 16:04:50 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn&apos;t...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>AI will get cheaper to use, and pricier to build, in 2027</title>
+    <link>https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/</link>
+    <guid>https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/</guid>
+    <pubDate>Tue, 29 Dec 2026 15:45:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
+    <description>AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors...</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>60 of our biggest announcements in 2026</title>
+    <link>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</link>
+    <guid>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</guid>
+    <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Google AI Blog</source>
+    <description>Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>The latest AI news we announced in December 2026</title>
+    <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</link>
+    <guid>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</guid>
+    <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Google AI Blog</source>
+    <description>Curved arc highlighting Frontier &amp; creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>The Aeon Pro is an elite controller for the gamer who has everything else</title>
+    <link>https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review</link>
+    <guid>https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review</guid>
+    <pubDate>Tue, 29 Dec 2026 14:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals,...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>A new app tries to redefine your relationship with phone calls</title>
+    <link>https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks</link>
+    <guid>https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks</guid>
+    <pubDate>Tue, 29 Dec 2026 14:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>Every new app or startup says they&apos;ll improve your life in some way; Catch is the rare service that sounds like it actually might. It&apos;s a phone dialer app from one of the cofounders of Clicks, and...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>PlayStation has been training AI on your personal data for months</title>
+    <link>https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</link>
+    <guid>https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</guid>
+    <pubDate>Tue, 29 Dec 2026 13:57:14 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week....</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>Claude’s office suite is a logical step toward workplace slopification</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</link>
+    <guid>https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</guid>
+    <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>Claude&apos;s version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>A guide to Congress’ big plans for Big Tech</title>
+    <link>https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers</link>
+    <guid>https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers</guid>
+    <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they&apos;ll get a chance to put those plans into action. The election was dominated by...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>New &quot;BunkerBuster&quot; Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules</title>
+    <link>https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html</link>
+    <guid>https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html</guid>
+    <pubDate>Tue, 29 Dec 2026 12:46:39 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server&apos;s own firewall blocks, researchers at Ikotas Labs, a security research firm,...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code</title>
+    <link>https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html</link>
+    <guid>https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html</guid>
+    <pubDate>Tue, 29 Dec 2026 12:31:15 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>A Defensive Framework to Mitigate Agentic Attacks</title>
+    <link>https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html</link>
+    <guid>https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html</guid>
+    <pubDate>Tue, 29 Dec 2026 12:15:11 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents...</description>
+    <category>Security</category>
   </item>
   <item>
     <title>On the AI Cryptography “Crisis”</title>
@@ -107,174 +269,12 @@
     <category>Security</category>
   </item>
   <item>
-    <title>The movies we couldn’t stop talking about in 2026</title>
-    <link>https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important</link>
-    <guid>https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important</guid>
-    <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>2026 really brought new meaning to &quot;let&apos;s all go to the movies.&quot; Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>Anthropic removes Claude feature that silently scanned your devices</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
-    <guid>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</guid>
-    <pubDate>Tue, 29 Dec 2026 11:11:29 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users&apos; devices, following backlash that described the inspection...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>Get Ready for AI in Your Brain</title>
-    <link>https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/</link>
-    <guid>https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/</guid>
-    <pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Wired AI</source>
-    <description>AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>How will we know when we’ve found life beyond Earth?</title>
-    <link>https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/</link>
-    <guid>https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/</guid>
-    <pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">MIT Tech Review</source>
-    <description>MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty...</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>Four predictions for cybersecurity in 2027</title>
-    <link>https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/</link>
-    <guid>https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/</guid>
-    <pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">MIT Tech Review</source>
-    <description>In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were...</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>The Worst Hacks of 2026</title>
-    <link>https://www.wired.com/story/the-worst-hacks-of-2026/</link>
-    <guid>https://www.wired.com/story/the-worst-hacks-of-2026/</guid>
-    <pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Wired AI</source>
-    <description>Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</title>
-    <link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</link>
-    <guid>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</guid>
-    <pubDate>Tue, 29 Dec 2026 07:50:25 +0000</pubDate>
+    <title>CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws</title>
+    <link>https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html</link>
+    <guid>https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html</guid>
+    <pubDate>Tue, 29 Dec 2026 12:03:05 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers</title>
-    <link>https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html</link>
-    <guid>https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html</guid>
-    <pubDate>Tue, 29 Dec 2026 04:18:04 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>Halo has disclosed that it&apos;s seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. &quot;Exploitation of...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One</title>
-    <link>https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html</link>
-    <guid>https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html</guid>
-    <pubDate>Tue, 29 Dec 2026 04:07:44 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation</title>
-    <link>https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</link>
-    <guid>https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</guid>
-    <pubDate>Tue, 29 Dec 2026 03:48:40 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution</title>
-    <link>https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html</link>
-    <guid>https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html</guid>
-    <pubDate>Tue, 29 Dec 2026 03:36:54 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>What Happens When Security Teams Give AI a Goal Instead of a Task</title>
-    <link>https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html</link>
-    <guid>https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html</guid>
-    <pubDate>Tue, 29 Dec 2026 03:18:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens</title>
-    <link>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</link>
-    <guid>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</guid>
-    <pubDate>Tue, 29 Dec 2026 03:17:05 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server</title>
-    <link>https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</link>
-    <guid>https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</guid>
-    <pubDate>Tue, 29 Dec 2026 03:01:25 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>AI’s gift to workers in 2027 could be more security holes to patch</title>
-    <link>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</link>
-    <guid>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</guid>
-    <pubDate>Mon, 28 Dec 2026 22:30:28 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
-    <description>AI hasn&apos;t brought a job apocalypse yet, but it&apos;s squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>Can a word-guessing game keep AI under control?</title>
-    <link>https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</link>
-    <guid>https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</guid>
-    <pubDate>Mon, 28 Dec 2026 21:27:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
-    <description>Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it&apos;s not as simple as it sounds.</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</title>
-    <link>https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</link>
-    <guid>https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</guid>
-    <pubDate>Mon, 28 Dec 2026 20:33:01 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
-    <description>As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>The Apple Watch Series 12 is back to its best price ahead of the new year</title>
-    <link>https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale</link>
-    <guid>https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale</guid>
-    <pubDate>Mon, 28 Dec 2026 17:16:06 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More</title>
-    <link>https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html</link>
-    <guid>https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html</guid>
-    <pubDate>Mon, 28 Dec 2026 17:00:39 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone&apos;s been digging through the board&apos;s emails for bank details. Would you have guessed a bug in...</description>
+    <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series...</description>
     <category>Security</category>
   </item>
 </channel>
