@@ -5,96 +5,232 @@
   <link>https://aamar-shahzad.github.io/techInsights/</link>
   <description>Daily curated news on AI, developer tools, and the tech industry</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 02:57:41 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 12:33:09 +0000</lastBuildDate>
   <atom:link href="https://aamar-shahzad.github.io/techInsights/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>AZ-900 July 2026 Blueprint: What Actually Trips People Up</title>
-    <link>https://dev.to/wordsbubble/az-900-july-2026-blueprint-what-actually-trips-people-up-3b3e</link>
-    <guid>https://dev.to/wordsbubble/az-900-july-2026-blueprint-what-actually-trips-people-up-3b3e</guid>
-    <pubDate>Tue, 29 Dec 2026 02:54:22 +0000</pubDate>
+    <title>Your Claude Code hook crashed. Did it still block the edit? I tried six cases</title>
+    <link>https://dev.to/dspv/your-claude-code-hook-crashed-did-it-still-block-the-edit-i-tried-six-cases-5703</link>
+    <guid>https://dev.to/dspv/your-claude-code-hook-crashed-did-it-still-block-the-edit-i-tried-six-cases-5703</guid>
+    <pubDate>Tue, 29 Dec 2026 12:26:59 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>If you&apos;re preparing for Microsoft Azure Fundamentals (AZ-900) under the July 20, 2026 blueprint, memorizing service names won&apos;t get you far. Most missed questions come down to picking the right...</description>
+    <description>A PreToolUse hook can stop Claude Code from touching files you care about. But what happens when the hook itself breaks? So I had it tested. Six tiny projects, one hook each, the same request in...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>简单账户模型的区块链货币系统说明</title>
-    <link>https://dev.to/bitcoinman/chong-jian-dan-zhang-hu-mo-xing-de-qu-kuai-lian-huo-bi-xi-tong-36n9</link>
-    <guid>https://dev.to/bitcoinman/chong-jian-dan-zhang-hu-mo-xing-de-qu-kuai-lian-huo-bi-xi-tong-36n9</guid>
-    <pubDate>Tue, 29 Dec 2026 02:52:50 +0000</pubDate>
+    <title>We wanted AI to write code. Somehow we became project managers</title>
+    <link>https://dev.to/ilyakislenko/we-wanted-ai-to-write-code-somehow-we-became-project-managers-3mak</link>
+    <guid>https://dev.to/ilyakislenko/we-wanted-ai-to-write-code-somehow-we-became-project-managers-3mak</guid>
+    <pubDate>Tue, 29 Dec 2026 12:26:43 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>后续，看情况，可以做一个简单区块链系统，用来学习。 就是只有货币功能，转账交易。用账户模型，不是utxo模型。 并且是pos机制。 那么开始前: tx,可以先暂定这四个成员: send value to sig 就是谁给谁转账。 然后每个账户绑定一个数据结构，用类的形式都可以。 比如: AddressState类 m_balance 暂时就只有一个成员吧m_balance，账号的余额。...</description>
+    <description>Hi, I&apos;m Ilya, one of the two founders of Volt, a workspace for people and AI agents. My friend Tema and I have known each other since school. We&apos;re both programmers, and one evening in January...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Warum liefert SVERWEIS den falschen Preis, wenn die Liste nicht sortiert ist?</title>
-    <link>https://dev.to/bestaitools-de/warum-liefert-sverweis-den-falschen-preis-wenn-die-liste-nicht-sortiert-ist-3dai</link>
-    <guid>https://dev.to/bestaitools-de/warum-liefert-sverweis-den-falschen-preis-wenn-die-liste-nicht-sortiert-ist-3dai</guid>
-    <pubDate>Tue, 29 Dec 2026 02:52:40 +0000</pubDate>
+    <title>Why Radar &amp; Sensor DSP Breaks on Microcontrollers (and a 22 KB Zero-libm C99 Fix)</title>
+    <link>https://dev.to/duhz/why-radar-sensor-dsp-breaks-on-microcontrollers-and-a-22-kb-zero-libm-c99-fix-5bng</link>
+    <guid>https://dev.to/duhz/why-radar-sensor-dsp-breaks-on-microcontrollers-and-a-22-kb-zero-libm-c99-fix-5bng</guid>
+    <pubDate>Tue, 29 Dec 2026 12:26:10 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>looking for 1090 rows 1-11 middle is row 6: 1020 smaller, go down rows 7-11 middle is row 9: 1110 bigger, go up rows 7- 8 middle is row 7: 1080 smaller, go down rows 8- 8 middle is row 8: 1050...</description>
+    <description>Most radar and physical-sensor DSP algorithms look clean in a MATLAB script or Jupyter notebook—and then completely fall apart the day you port them onto an STM32, ESP32, or Cortex-M...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Should Claude edit your game files directly or propose changes through osFoundry?</title>
-    <link>https://dev.to/bbt_c84feb0f535/should-claude-edit-your-game-files-directly-or-propose-changes-through-osfoundry-133b</link>
-    <guid>https://dev.to/bbt_c84feb0f535/should-claude-edit-your-game-files-directly-or-propose-changes-through-osfoundry-133b</guid>
-    <pubDate>Tue, 29 Dec 2026 02:52:06 +0000</pubDate>
+    <title>Bench press or be benched: what 664 passing checks missed</title>
+    <link>https://dev.to/alexmikhalev/bench-press-or-be-benched-what-664-passing-checks-missed-l53</link>
+    <guid>https://dev.to/alexmikhalev/bench-press-or-be-benched-what-664-passing-checks-missed-l53</guid>
+    <pubDate>Tue, 29 Dec 2026 12:26:07 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Short version: let Claude Code edit directly while the prototype has no feel worth protecting, and switch to proposals the day a number in the game was tuned by hand. The rest of this note is the...</description>
+    <description>Three ports of a search engine passed the same 664 checks. Then we tried new inputs and found the same wrong condition in all three. It changed a handful of filename scores. That is the part of...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>My 2026 working for myself: 5 Windows apps built from scratch, my first 2 Android apps, and 12 books self-published on Amazon. The hex editor and Linux driver books found buyers. I finished 167 books, too. Thanks to everyone who used or bought my work.</title>
-    <link>https://dev.to/yutakahirata/my-2026-working-for-myself-5-windows-apps-built-from-scratch-my-first-2-android-apps-and-12-1d8b</link>
-    <guid>https://dev.to/yutakahirata/my-2026-working-for-myself-5-windows-apps-built-from-scratch-my-first-2-android-apps-and-12-1d8b</guid>
-    <pubDate>Tue, 29 Dec 2026 02:50:58 +0000</pubDate>
+    <title>AI for revenue operations: a small eval harness with the answer key written first</title>
+    <link>https://dev.to/kimolsen/ai-for-revenue-operations-a-small-eval-harness-with-the-answer-key-written-first-51he</link>
+    <guid>https://dev.to/kimolsen/ai-for-revenue-operations-a-small-eval-harness-with-the-answer-key-written-first-51he</guid>
+    <pubDate>Tue, 29 Dec 2026 12:25:59 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
+    <description>AI for revenue operations needs a way to decide when to switch models, and the cheapest honest way is a small eval on your own tasks. This post walks through the harness Claude built for that, at...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Auditing Charset Declarations, Unicode Normalization, Bidi Controls, and Bilingual Typography in Python</title>
-    <link>https://dev.to/wangdada8208/auditing-charset-declarations-unicode-normalization-bidi-controls-and-bilingual-typography-in-57p7</link>
-    <guid>https://dev.to/wangdada8208/auditing-charset-declarations-unicode-normalization-bidi-controls-and-bilingual-typography-in-57p7</guid>
-    <pubDate>Tue, 29 Dec 2026 02:50:15 +0000</pubDate>
+    <title>The best free container tools for developers in 2027, from Kiri to Podman</title>
+    <link>https://dev.to/x24io3/the-best-free-container-tools-for-developers-in-2027-from-kiri-to-podman-3lka</link>
+    <guid>https://dev.to/x24io3/the-best-free-container-tools-for-developers-in-2027-from-kiri-to-podman-3lka</guid>
+    <pubDate>Tue, 29 Dec 2026 12:24:11 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Most bilingual websites and public AI-agent APIs assume text encoding is a &quot;solved problem&quot; once they drop &lt;meta charset=&quot;utf-8&quot;&gt; into a root layout. In practice, modern services publish the same...</description>
+    <description>Running containers on your own machine doesn&apos;t have to cost anything. Several open-source engines keep the docker CLI and Compose working, and some of them come with extras such as Kubernetes or a...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Apakah koneksi database read-only cukup untuk Claude Code, dan apa yang ditambahkan izin akses osFoundry?</title>
-    <link>https://dev.to/bbt-id/apakah-koneksi-database-read-only-cukup-untuk-claude-code-dan-apa-yang-ditambahkan-izin-akses-dko</link>
-    <guid>https://dev.to/bbt-id/apakah-koneksi-database-read-only-cukup-untuk-claude-code-dan-apa-yang-ditambahkan-izin-akses-dko</guid>
-    <pubDate>Tue, 29 Dec 2026 02:49:56 +0000</pubDate>
+    <title>The Last Excavation of Crater Four</title>
+    <link>https://dev.to/nrjchnd/the-last-excavation-of-crater-four-10ca</link>
+    <guid>https://dev.to/nrjchnd/the-last-excavation-of-crater-four-10ca</guid>
+    <pubDate>Tue, 29 Dec 2026 12:24:09 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Dokumentasi Claude Code memberi satu kalimat saran tentang database: pakai user database read-only di connection string supaya query yang dijalankan Claude tidak bisa mengubah data (dokumentasi...</description>
+    <description>I&apos;ve been running a small artificial-life terrarium on my GPU. Tiny neural-net organisms eat, hunt, merge, mutate and write to a shared message board, and nobody tells them what to do. One run,...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>France&apos;s e-invoicing reform in 2027: SIREN vs SIRET, 0225 addresses, BT-3 codes and 30 offline checks — frinvoice.js (part 62)</title>
-    <link>https://dev.to/ongyeollab/frances-e-invoicing-reform-in-2027-siren-vs-siret-0225-addresses-bt-3-codes-and-30-offline-onj</link>
-    <guid>https://dev.to/ongyeollab/frances-e-invoicing-reform-in-2027-siren-vs-siret-0225-addresses-bt-3-codes-and-30-offline-onj</guid>
-    <pubDate>Tue, 29 Dec 2026 02:49:56 +0000</pubDate>
+    <title>I built Vent: a free, ad-free journaling app for Web, Chromebook &amp; Android</title>
+    <link>https://dev.to/dev_remix/i-built-vent-a-free-ad-free-journaling-app-for-web-chromebook-android-5eoj</link>
+    <guid>https://dev.to/dev_remix/i-built-vent-a-free-ad-free-journaling-app-for-web-chromebook-android-5eoj</guid>
+    <pubDate>Tue, 29 Dec 2026 12:23:45 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>France&apos;s B2B e-invoicing reform is no longer a 2027 plan. Since 1 September 2026 every taxable business in France has to be able to receive an e-invoice through a Plateforme Agréée, and large...</description>
+    <description>I wanted a calm place to vent late at night without immediately getting hit by ads, subscriptions, or red streak counters telling me I missed a day. So I built Vent — a simple, free emotional...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Why two talking-head renders can differ even with the same audio</title>
-    <link>https://dev.to/lunct/why-two-talking-head-renders-can-differ-even-with-the-same-audio-2e29</link>
-    <guid>https://dev.to/lunct/why-two-talking-head-renders-can-differ-even-with-the-same-audio-2e29</guid>
-    <pubDate>Tue, 29 Dec 2026 02:49:52 +0000</pubDate>
+    <title>Kiri vs Docker Desktop vs OrbStack: which one should you pick in 2027?</title>
+    <link>https://dev.to/x24io3/kiri-vs-docker-desktop-vs-orbstack-which-one-should-you-pick-in-2027-31ki</link>
+    <guid>https://dev.to/x24io3/kiri-vs-docker-desktop-vs-orbstack-which-one-should-you-pick-in-2027-31ki</guid>
+    <pubDate>Tue, 29 Dec 2026 12:23:44 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Two clips use the same portrait and the same WAV file. You change one emotion setting, render again and notice that the head moves differently. How much of that change came from the setting? In...</description>
+    <description>If you run containers on a Mac, three names come up most: Docker Desktop, OrbStack and Kiri. All three put a Linux VM on your Mac, serve the Docker Engine API inside it, and let the docker CLI and...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>`threading.local` Is Not Request-Local: Why a Thread Pool Leaks One User Into the Next Request</title>
-    <link>https://dev.to/fluyliu/threadinglocal-is-not-request-local-why-a-thread-pool-leaks-one-user-into-the-next-request-518o</link>
-    <guid>https://dev.to/fluyliu/threadinglocal-is-not-request-local-why-a-thread-pool-leaks-one-user-into-the-next-request-518o</guid>
-    <pubDate>Tue, 29 Dec 2026 02:49:26 +0000</pubDate>
+    <title>Refreshing a dated price snapshot without publishing a broken one</title>
+    <link>https://dev.to/aiapibridge/refreshing-a-dated-price-snapshot-without-publishing-a-broken-one-40pe</link>
+    <guid>https://dev.to/aiapibridge/refreshing-a-dated-price-snapshot-without-publishing-a-broken-one-40pe</guid>
+    <pubDate>Tue, 29 Dec 2026 12:23:29 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>There is a subtle bug waiting in code that stores request data in threading.local. On the surface, the object looks like a safe place for per-request values: each thread gets its own attribute...</description>
+    <description>Price pages drift. A catalog entry can gain a route group, a context-length branch, or an empty billing expression. If a refresh script treats every upstream surprise as an empty list or a null...</description>
     <category>Developer Tools</category>
+  </item>
+  <item>
+    <title>On the AI Cryptography “Crisis”</title>
+    <link>https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html</link>
+    <guid>https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html</guid>
+    <pubDate>Tue, 29 Dec 2026 12:04:28 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Schneier on Security</source>
+    <description>I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>The movies we couldn’t stop talking about in 2026</title>
+    <link>https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important</link>
+    <guid>https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>2026 really brought new meaning to &quot;let&apos;s all go to the movies.&quot; Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>Anthropic removes Claude feature that silently scanned your devices</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
+    <guid>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</guid>
+    <pubDate>Tue, 29 Dec 2026 11:11:29 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users&apos; devices, following backlash that described the inspection...</description>
+    <category>Tech Industry</category>
+  </item>
+  <item>
+    <title>Get Ready for AI in Your Brain</title>
+    <link>https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/</link>
+    <guid>https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/</guid>
+    <pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Wired AI</source>
+    <description>AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>How will we know when we’ve found life beyond Earth?</title>
+    <link>https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/</link>
+    <guid>https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/</guid>
+    <pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">MIT Tech Review</source>
+    <description>MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty...</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Four predictions for cybersecurity in 2027</title>
+    <link>https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/</link>
+    <guid>https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/</guid>
+    <pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">MIT Tech Review</source>
+    <description>In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were...</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>The Worst Hacks of 2026</title>
+    <link>https://www.wired.com/story/the-worst-hacks-of-2026/</link>
+    <guid>https://www.wired.com/story/the-worst-hacks-of-2026/</guid>
+    <pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">Wired AI</source>
+    <description>Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</title>
+    <link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</link>
+    <guid>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</guid>
+    <pubDate>Tue, 29 Dec 2026 07:50:25 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers</title>
+    <link>https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html</link>
+    <guid>https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html</guid>
+    <pubDate>Tue, 29 Dec 2026 04:18:04 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>Halo has disclosed that it&apos;s seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. &quot;Exploitation of...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One</title>
+    <link>https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html</link>
+    <guid>https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html</guid>
+    <pubDate>Tue, 29 Dec 2026 04:07:44 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation</title>
+    <link>https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</link>
+    <guid>https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</guid>
+    <pubDate>Tue, 29 Dec 2026 03:48:40 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution</title>
+    <link>https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html</link>
+    <guid>https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html</guid>
+    <pubDate>Tue, 29 Dec 2026 03:36:54 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>What Happens When Security Teams Give AI a Goal Instead of a Task</title>
+    <link>https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html</link>
+    <guid>https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html</guid>
+    <pubDate>Tue, 29 Dec 2026 03:18:00 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens</title>
+    <link>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</link>
+    <guid>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</guid>
+    <pubDate>Tue, 29 Dec 2026 03:17:05 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security...</description>
+    <category>Security</category>
+  </item>
+  <item>
+    <title>mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server</title>
+    <link>https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</link>
+    <guid>https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</guid>
+    <pubDate>Tue, 29 Dec 2026 03:01:25 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
+    <description>Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports...</description>
+    <category>Security</category>
   </item>
   <item>
     <title>AI’s gift to workers in 2027 could be more security holes to patch</title>
@@ -133,148 +269,13 @@
     <category>Tech Industry</category>
   </item>
   <item>
-    <title>⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More</title>
+    <title>⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More</title>
     <link>https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html</link>
     <guid>https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html</guid>
     <pubDate>Mon, 28 Dec 2026 17:00:39 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
     <description>Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone&apos;s been digging through the board&apos;s emails for bank details. Would you have guessed a bug in...</description>
     <category>Security</category>
-  </item>
-  <item>
-    <title>React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget</title>
-    <link>https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</link>
-    <guid>https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</guid>
-    <pubDate>Mon, 28 Dec 2026 16:27:40 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation</title>
-    <link>https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</link>
-    <guid>https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</guid>
-    <pubDate>Mon, 28 Dec 2026 16:09:24 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package&apos;s SVG Logo</title>
-    <link>https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html</link>
-    <guid>https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html</guid>
-    <pubDate>Mon, 28 Dec 2026 16:04:50 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>6 ways to stick to your 2027 resolutions with Search</title>
-    <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
-    <guid>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</guid>
-    <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Google AI Blog</source>
-    <description>Animation with varying color backgrounds and &quot;2027&quot;. Instead of the 0 there are different products, one at a time, and a Google search bar over each product</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic</title>
-    <link>https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html</link>
-    <guid>https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html</guid>
-    <pubDate>Mon, 28 Dec 2026 15:47:05 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Hacker News</source>
-    <description>Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes,...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>Springer Nature’s websites have been offline for days after a cyberattack</title>
-    <link>https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack</link>
-    <guid>https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack</guid>
-    <pubDate>Mon, 28 Dec 2026 15:46:39 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports....</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>Trump refuses to sign tougher AI export control bill — but will let it become law</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</link>
-    <guid>https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</guid>
-    <pubDate>Mon, 28 Dec 2026 15:13:10 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>President Donald Trump says he won&apos;t sign an export control bill limiting China&apos;s access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>With the Echo Show 16, Amazon finally put a computer in my kitchen</title>
-    <link>https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display</link>
-    <guid>https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display</guid>
-    <pubDate>Mon, 28 Dec 2026 14:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>Amazon&apos;s new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>2026 was the year that AI changed security forever</title>
-    <link>https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/</link>
-    <guid>https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/</guid>
-    <pubDate>Mon, 28 Dec 2026 13:00:38 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Ars Technica</source>
-    <description>The good, the bad, and the hype of AI&apos;s role in today&apos;s security regimens.</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>I’m ready to hand my inbox over to AI</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents</link>
-    <guid>https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents</guid>
-    <pubDate>Mon, 28 Dec 2026 13:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I&apos;m signed right back up....</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>The year AI broke our faith in the written world</title>
-    <link>https://www.theverge.com/tech/1062023/pangram-ai-writing-2026</link>
-    <guid>https://www.theverge.com/tech/1062023/pangram-ai-writing-2026</guid>
-    <pubDate>Mon, 28 Dec 2026 12:30:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you&apos;ve never heard of, and magazines you have. Publishers are pulling books...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>Backdoor in Debian Linux</title>
-    <link>https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html</link>
-    <guid>https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html</guid>
-    <pubDate>Mon, 28 Dec 2026 12:03:41 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Schneier on Security</source>
-    <description>Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an...</description>
-    <category>Security</category>
-  </item>
-  <item>
-    <title>The Pixel Tag is almost the best Android tracker around</title>
-    <link>https://www.theverge.com/tech/1059189/google-pixel-tag-review</link>
-    <guid>https://www.theverge.com/tech/1059189/google-pixel-tag-review</guid>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>Google has always been late to smart trackers. It didn&apos;t launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>The AI race to where?</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win</link>
-    <guid>https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win</guid>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
-    <description>Whatever it is we&apos;re trying to achieve with AI, it feels like we&apos;re not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from...</description>
-    <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>Math Drama Is Officially the Sexiest Drama</title>
-    <link>https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/</link>
-    <guid>https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/</guid>
-    <pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">Wired AI</source>
-    <description>In 2026, AI came for the mathematicians, raising the question: Is anyone safe?</description>
-    <category>AI</category>
   </item>
 </channel>
 </rss>
