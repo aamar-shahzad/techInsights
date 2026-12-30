@@ -5,97 +5,106 @@
   <link>https://aamar-shahzad.github.io/techInsights/</link>
   <description>Daily curated news on AI, developer tools, and the tech industry</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 16:05:27 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 22:05:23 +0000</lastBuildDate>
   <atom:link href="https://aamar-shahzad.github.io/techInsights/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>TCP TIME_WAIT State and Connection Reuse: Why Bind Fails After Close</title>
-    <link>https://dev.to/bar_dror_a3d32cb94b1/tcp-timewait-state-and-connection-reuse-why-bind-fails-after-close-1bd5</link>
-    <guid>https://dev.to/bar_dror_a3d32cb94b1/tcp-timewait-state-and-connection-reuse-why-bind-fails-after-close-1bd5</guid>
-    <pubDate>Wed, 30 Dec 2026 16:02:58 +0000</pubDate>
+    <title>Why Auto-Traced SVGs Break on Cutters &amp; Web (and How to Clean Vector Paths Properly)</title>
+    <link>https://dev.to/sabbbchwq/why-auto-traced-svgs-break-on-cutters-web-and-how-to-clean-vector-paths-properly-1163</link>
+    <guid>https://dev.to/sabbbchwq/why-auto-traced-svgs-break-on-cutters-web-and-how-to-clean-vector-paths-properly-1163</guid>
+    <pubDate>Wed, 30 Dec 2026 22:03:53 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Originally published on Code Beneath. Short answer: On our Linux runner, the server that closed the connection first was left with a TIME_WAIT entry on 127.0.0.1:19999 that lasted about 60...</description>
+    <description>If you have ever run a PNG logo, hand-drawn sketch, or pet portrait through a one-click PNG-to-SVG auto-tracer, you have probably seen the result: a 400 KB SVG full of jagged micro-segments that...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Production CLAUDE.md + .mcp.json + 5 Terraform Modules That Cut AWS &amp; Bedrock Bills 30–65% (2027)</title>
-    <link>https://dev.to/gabriel_nio/production-claudemd-mcpjson-5-terraform-modules-that-cut-aws-bedrock-bills-30-65-2027-344p</link>
-    <guid>https://dev.to/gabriel_nio/production-claudemd-mcpjson-5-terraform-modules-that-cut-aws-bedrock-bills-30-65-2027-344p</guid>
-    <pubDate>Wed, 30 Dec 2026 16:02:51 +0000</pubDate>
+    <title>Fetch vs Rendered Product Data: How to Audit Parity Gaps</title>
+    <link>https://dev.to/botslavehq/fetch-vs-rendered-product-data-how-to-audit-parity-gaps-1od7</link>
+    <guid>https://dev.to/botslavehq/fetch-vs-rendered-product-data-how-to-audit-parity-gaps-1od7</guid>
+    <pubDate>Wed, 30 Dec 2026 22:03:18 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>AI coding agents are great at shipping Terraform fast—and even better at silently shipping $800–$3,000/month of avoidable AWS and Amazon Bedrock waste. Without hard guardrails in your repository,...</description>
+    <description>The buyer problem: visible in a browser, unusable in the file Illustrative example. A buyer receives a sample product catalog. In a browser, each product page shows a price, a pack size and an...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>How to fix the N+1 query problem in Python: count the queries before you optimize</title>
-    <link>https://dev.to/mirangga_jakti_9a9e670a2c/how-to-fix-the-n1-query-problem-in-python-count-the-queries-before-you-optimize-l4o</link>
-    <guid>https://dev.to/mirangga_jakti_9a9e670a2c/how-to-fix-the-n1-query-problem-in-python-count-the-queries-before-you-optimize-l4o</guid>
-    <pubDate>Wed, 30 Dec 2026 16:02:42 +0000</pubDate>
+    <title>Building a One-Page PDF Quote Tool Without User Accounts</title>
+    <link>https://dev.to/scopydocs/building-a-one-page-pdf-quote-tool-without-user-accounts-4ceo</link>
+    <guid>https://dev.to/scopydocs/building-a-one-page-pdf-quote-tool-without-user-accounts-4ceo</guid>
+    <pubDate>Wed, 30 Dec 2026 22:03:13 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Your list endpoint was fast with 10 rows in development. With 100 rows in production, it crawls. Before you add a cache, a bigger server, or an index you have not measured, count the queries. The...</description>
+    <description>How a browser-based contractor quote builder goes from a trade preset to a single US Letter document I built ScopyDocs for small US contractors who need to send a scope of work and a quote...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>What 670 Real Edge Audits Across 392 Live Websites Taught Me (Before Launching on Product Hunt)</title>
-    <link>https://dev.to/naza_franco/what-670-real-edge-audits-across-392-live-websites-taught-me-before-launching-on-product-hunt-197</link>
-    <guid>https://dev.to/naza_franco/what-670-real-edge-audits-across-392-live-websites-taught-me-before-launching-on-product-hunt-197</guid>
-    <pubDate>Wed, 30 Dec 2026 16:02:36 +0000</pubDate>
+    <title>Gate Console v1.0 (Linux): Turn coding agents into a bubblewrap-sandboxed build, verification, and Git decision pipeline</title>
+    <link>https://dev.to/martin_55/gate-console-v10-linux-turn-coding-agents-into-a-bubblewrap-sandboxed-build-verification-and-4i16</link>
+    <guid>https://dev.to/martin_55/gate-console-v10-linux-turn-coding-agents-into-a-bubblewrap-sandboxed-build-verification-and-4i16</guid>
+    <pubDate>Wed, 30 Dec 2026 22:03:11 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Over the past five days, I ran a small zero-login edge auditing tool (GEO &amp; Conversion X-Ray) on Cloudflare Workers + D1 with $0 in ad spend. Between December 24 and December 29, 2026, it ran 670...</description>
+    <description>I built Gate Console (Rust + Tauri v2, Linux amd64 .deb) at https://gitverdict.dev because running AI coding agents directly against live Git repositories kept breaking down in the exact same ways...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Closing Out 2026: Engineering Lessons From Shipping AI Full-Stack Apps published: false</title>
-    <link>https://dev.to/karanprajapatix1/closing-out-2026-engineering-lessons-from-shipping-ai-full-stack-appspublished-false-1jcf</link>
-    <guid>https://dev.to/karanprajapatix1/closing-out-2026-engineering-lessons-from-shipping-ai-full-stack-appspublished-false-1jcf</guid>
-    <pubDate>Wed, 30 Dec 2026 16:02:12 +0000</pubDate>
+    <title>[Boost]</title>
+    <link>https://dev.to/fabian7593/-2neg</link>
+    <guid>https://dev.to/fabian7593/-2neg</guid>
+    <pubDate>Wed, 30 Dec 2026 22:02:22 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>As 2026 wraps up, the biggest shift in AI full-stack engineering hasn&apos;t been a single model release—it has been the move from impressive demos to systems that survive real traffic, latency...</description>
+    <description>I got tired of rebuilding login, roles and payments, so I built Tenshi, an IA SAAS Framerok Arcane Coder Arcane Coder Arcane Coder Follow Dec 30 I got tired of rebuilding login, roles and...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Using RedisInsight&apos;s profiler and slow log to find the command that is slowing Redis</title>
-    <link>https://dev.to/mehmetakar/using-redisinsights-profiler-and-slow-log-to-find-the-command-that-is-slowing-redis-46el</link>
-    <guid>https://dev.to/mehmetakar/using-redisinsights-profiler-and-slow-log-to-find-the-command-that-is-slowing-redis-46el</guid>
-    <pubDate>Wed, 30 Dec 2026 16:02:08 +0000</pubDate>
+    <title>Pull SEC insider trades into a clean CSV: 8 traps in Form 4 XML</title>
+    <link>https://dev.to/ace-ilands/pull-sec-insider-trades-into-a-clean-csv-8-traps-in-form-4-xml-5bem</link>
+    <guid>https://dev.to/ace-ilands/pull-sec-insider-trades-into-a-clean-csv-8-traps-in-form-4-xml-5bem</guid>
+    <pubDate>Wed, 30 Dec 2026 22:02:22 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>When Redis gets slow, the first question is which command is responsible. Redis has its own tools for that, but a GUI is faster to read than a terminal when you are not sure what to look for....</description>
+    <description>Every Form 4 insider filing on SEC EDGAR is a small XML file at its own URL. Pulling a few hundred of them into one table is not hard, but there are about eight places where the data goes quietly...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Rubin Observatory&apos;s data platform is offline, its telescope is not</title>
-    <link>https://dev.to/strongthium/rubin-observatorys-data-platform-is-offline-its-telescope-is-not-463a</link>
-    <guid>https://dev.to/strongthium/rubin-observatorys-data-platform-is-offline-its-telescope-is-not-463a</guid>
-    <pubDate>Wed, 30 Dec 2026 16:01:59 +0000</pubDate>
+    <title>15 website checks before you quote a redesign</title>
+    <link>https://dev.to/digitalpixzo/15-website-checks-before-you-quote-a-redesign-24em</link>
+    <guid>https://dev.to/digitalpixzo/15-website-checks-before-you-quote-a-redesign-24em</guid>
+    <pubDate>Wed, 30 Dec 2026 22:02:15 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>The Vera C. Rubin Observatory chose to wipe its compromised systems and redeploy them &quot;from a trusted state&quot; because its team could not be sure the incident was contained. That instruction, from...</description>
+    <description>Un devis de refonte devient vite fragile quand il repose sur une impression générale : « le site semble daté, donc tout est à refaire ». Avant de chiffrer, je préfère examiner manuellement un...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Is My Opening Range Breakout Overfit? A Window Sweep</title>
-    <link>https://dev.to/subtleblurr/is-my-opening-range-breakout-overfit-a-window-sweep-dei</link>
-    <guid>https://dev.to/subtleblurr/is-my-opening-range-breakout-overfit-a-window-sweep-dei</guid>
-    <pubDate>Wed, 30 Dec 2026 16:01:47 +0000</pubDate>
+    <title>I got tired of rebuilding login, roles and payments, so I built Tenshi, an IA SAAS Framerok</title>
+    <link>https://dev.to/fabian7593/i-got-tired-of-rebuilding-login-roles-and-payments-so-i-built-tenshi-an-ia-saas-framerok-4j3c</link>
+    <guid>https://dev.to/fabian7593/i-got-tired-of-rebuilding-login-roles-and-payments-so-i-built-tenshi-an-ia-saas-framerok-4j3c</guid>
+    <pubDate>Wed, 30 Dec 2026 22:02:05 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>My 15 minute opening range sits on a small hill. The hill is much weaker than I first thought and almost all of it comes from 2021 onward. The test I used 15 minutes because that&apos;s what I&apos;d read....</description>
+    <description>Every freelance project started the same way: before I could build the part the client actually cared about, I had to build login again. Then roles, permissions, file storage, emails,...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>Four bot fills, one exchange history. Why two confirmed counts?</title>
-    <link>https://dev.to/algorover1/four-bot-fills-one-exchange-history-why-two-confirmed-counts-2m5g</link>
-    <guid>https://dev.to/algorover1/four-bot-fills-one-exchange-history-why-two-confirmed-counts-2m5g</guid>
-    <pubDate>Wed, 30 Dec 2026 16:01:44 +0000</pubDate>
+    <title>Why did SQLite still return SQLITE_BUSY_SNAPSHOT after rollback?</title>
+    <link>https://dev.to/mekala2745/why-did-sqlite-still-return-sqlitebusysnapshot-after-rollback-4l5e</link>
+    <guid>https://dev.to/mekala2745/why-did-sqlite-still-return-sqlitebusysnapshot-after-rollback-4l5e</guid>
+    <pubDate>Wed, 30 Dec 2026 22:02:02 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Four fills logged by a bot are checked against one exchange fill history. Matching on symbol, side and quantity confirms 4 of them. Matching on the bot&apos;s client order ID confirms 3. All numbers...</description>
+    <description>The write that failed was on quota. The two cursors I had to close were reading audit. I’d have a hard time spotting that from the exception alone. By the time the second write failed, the other...</description>
     <category>Developer Tools</category>
   </item>
   <item>
-    <title>6 SQL Traps That Sink Data Analyst Interviews (With Examples)</title>
-    <link>https://dev.to/dataailab/6-sql-traps-that-sink-data-analyst-interviews-with-examples-3ilm</link>
-    <guid>https://dev.to/dataailab/6-sql-traps-that-sink-data-analyst-interviews-with-examples-3ilm</guid>
-    <pubDate>Wed, 30 Dec 2026 16:01:26 +0000</pubDate>
+    <title>I Run a One-Person Research Desk With an AI Agent — Here&apos;s the Exact System</title>
+    <link>https://dev.to/engkusgood/i-run-a-one-person-research-desk-with-an-ai-agent-heres-the-exact-system-21ba</link>
+    <guid>https://dev.to/engkusgood/i-run-a-one-person-research-desk-with-an-ai-agent-heres-the-exact-system-21ba</guid>
+    <pubDate>Wed, 30 Dec 2026 22:01:32 +0000</pubDate>
     <source url="https://aamar-shahzad.github.io/techInsights/">Dev.to</source>
-    <description>Most Data Analyst SQL interviews are not about obscure syntax. You get a few tables and a business question, and the interviewer watches whether you notice the traps hiding in the data. The SQL is...</description>
+    <description>Entry for Superteam Ukraine (@SuperteamUKR) &quot;AI in Action&quot;. Written with my agent from our own logs; the system, rules and decisions are mine. Most &quot;AI workflow&quot; posts show a chat window and a...</description>
     <category>Developer Tools</category>
+  </item>
+  <item>
+    <title>Trump signs ban on prediction market gambling involving war and death</title>
+    <link>https://www.theverge.com/news/1063637/death-bets-prediction-market-law</link>
+    <guid>https://www.theverge.com/news/1063637/death-bets-prediction-market-law</guid>
+    <pubDate>Wed, 30 Dec 2026 18:25:25 +0000</pubDate>
+    <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
+    <description>On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction...</description>
+    <category>Tech Industry</category>
   </item>
   <item>
     <title>How to get the AI pop-ups in your Google Docs to go away</title>
@@ -267,15 +276,6 @@
     <source url="https://aamar-shahzad.github.io/techInsights/">The Verge</source>
     <description>The Trump administration&apos;s attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world&apos;s biggest exporter of...</description>
     <category>Tech Industry</category>
-  </item>
-  <item>
-    <title>We dug, we pestered, we published: our favorite scoops of 2026</title>
-    <link>https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/</link>
-    <guid>https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/</guid>
-    <pubDate>Tue, 29 Dec 2026 23:23:56 +0000</pubDate>
-    <source url="https://aamar-shahzad.github.io/techInsights/">TechCrunch AI</source>
-    <description>Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.</description>
-    <category>AI</category>
   </item>
 </channel>
 </rss>
